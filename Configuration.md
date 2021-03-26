@@ -14,7 +14,7 @@
 # Default
 This is the default maze configuration generation of the game. It can be changed inside the configuration menu.
 
-### Strcutures
+### Structures
 |Structure| Number
 |------|------
 |Temples|6
