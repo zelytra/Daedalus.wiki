@@ -3,22 +3,13 @@
 * **Corrider with :** 7 blocks
 * **Wall heigh :** 20 blocks  
 
-|Structure| Numbers
-|------|------
-|RedTeam|1
-|GreenTeam|1
-|YellowTeam|1
-|BlueTeam|1
-|MinotaurTeam|1
-
-|Teams| Numbers
-|------|------
-|RedTeam|3-5
-|GreenTeam|3-5
-|YellowTeam|3-5
-|BlueTeam|3-5
-|MinotaurTeam|5-7
-
+|Teams| Structures Amount | Player Amount
+|------|------|------
+|RedTeam|1|3-5
+|GreenTeam|1|3-5
+|YellowTeam|1|3-5
+|BlueTeam|1|3-5
+|MinotaurTeam|1|5-7
 # Default
 This is the default maze configuration generation of the game. It can be changed inside the configuration menu.
 
