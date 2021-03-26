@@ -188,55 +188,55 @@ Haste II 120s
 Invisibility 60s
 
 
-Malédictions
+# Malédictions
 A partir de l’épisode 3, le Minotaure peut choisir de maudire une équipe d’humains. Il possède 4 malédictions et ne peut pas maudire une équipe deux fois. Lors d’une malédiction apparaît le message suivant : “Le Minotaure a maudit l’équipe [COULEUR] pour cet épisode”. 
 Ces malédictions sont :
-Malédiction de Chronos : Slowness I ;
+* Malédiction de Chronos : Slowness I ;
 
-Malédiction d’Héphaïstos : les fusions sont bloquées et les enchantements coûtent trois fois plus cher ;
+* Malédiction d’Héphaïstos : les fusions sont bloquées et les enchantements coûtent trois fois plus cher ;
 
-Malédiction de Méduse : tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 10 secondes) ;
+* Malédiction de Méduse : tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 10 secondes) ;
 
-Malédiction de Tantale : les joueurs de l’équipe ne peuvent plus manger pendant l’épisode (sauf une fois à la moitié de l’épisode). CHEH !
+* Malédiction de Tantale : les joueurs de l’équipe ne peuvent plus manger pendant l’épisode (sauf une fois à la moitié de l’épisode). CHEH !
 
-Endroits spécifiques et événements
+# Endroits spécifiques et événements
 Durant le jeu, des événements aléatoires surviendront au début de ou pendant certains épisodes, rendant chaque partie unique ! Ces événements peuvent survenir dans des lieux particuliers, lieux qui peuvent aussi avoir d’autres fonctionnalités.
-1) Lieux d’intérêt
+## 1) Lieux d’intérêt
 Les mines à ciel ouvert : générées aléatoirement dans le labyrinthe, elles permettront aux joueurs de récolter des minerais afin de se stuffer pendant la partie. Elles donneront 1 à 2 items divins selon votre chance. (15)
 
-Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures, potions). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
+* Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures, potions). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
 
 Via une boussole custom, les joueurs pourront trouver les temples grâce à l’orientation et la distance indiquées. 
 
-Les Enfers : il s’agit d’un nether custom où seule l’équipe d’Hadès peut aller, et réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
+* Les Enfers : il s’agit d’un nether custom où seule l’équipe d’Hadès peut aller, et réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
 
-Le Jardin des Hespérides : il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien ! (5)
+* Le Jardin des Hespérides : il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien !
 
-Île de Circée : Circée est une magicienne puissante qui a le pouvoir de métamorphoser les hommes en animaux, en témoignera Ulysse. Dans son île (présente en réalité en cinq exemplaires), les joueurs trouveront de quoi se nourrir. (5)
+* Île de Circée : Circée est une magicienne puissante qui a le pouvoir de métamorphoser les hommes en animaux, en témoignera Ulysse. Dans son île (présente en réalité en cinq exemplaires), les joueurs trouveront de quoi se nourrir.
 
-Donjons : lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…). (15)
+* Donjons : lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…).
 
-Oracle : lorsqu’une équipe d’humains s’y rend, elle peut faire apparaître les coordonnées du Dieu d’une autre équipe ou du Minotaure toutes les minutes via un item. Pour cela, il faudra...
-2) Événements aléatoires
+* Oracle : lorsqu’une équipe d’humains s’y rend, elle peut faire apparaître les coordonnées du Dieu d’une autre équipe ou du Minotaure toutes les minutes via un item. Pour cela, il faudra...
+## 2) Événements aléatoires
 Ils surviendront aléatoirement entre l’épisode 2 et 5 (un événement en début d’épisode, disponible jusqu’à l’épisode suivant).
 
 
-Retour d’Ulysse : un autel est présent à chaque camp de base (dont le spawn du Minotaure) et permet de se téléporter dans une zone d’épreuve, en échange d’une pomme d’or. A partir de l’épisode [?], un seul joueur par équipe peut être téléporté. Il recevra un arc custom et essayera d’atteindre une cible difficile d’accès (nous n’en dirons pas plus). 
+* Retour d’Ulysse : un autel est présent à chaque camp de base (dont le spawn du Minotaure) et permet de se téléporter dans une zone d’épreuve, en échange d’une pomme d’or. A partir de l’épisode [?], un seul joueur par équipe peut être téléporté. Il recevra un arc custom et essayera d’atteindre une cible difficile d’accès (nous n’en dirons pas plus). 
 S’il réussit, il obtiendra un arc Infinity. Dans les deux cas, il sera téléporté à l’autel après l’épreuve.
 
-Un Event donnant une unique pomme de Notch ?
-Une quête du style "retrouvez le Nectar perdu de l’Olympe” et le ramener à une structure existante / une nouvelle structure, en échange d’un bonus (effet, loot ?)
+* Un Event donnant une unique pomme de Notch ?
+* Une quête du style "retrouvez le Nectar perdu de l’Olympe” et le ramener à une structure existante / une nouvelle structure, en échange d’un bonus (effet, loot ?)
 
-Easter eggs
-Achievement OEdipe : tuer quelqu’un dans un combat avec un effet Blindness. 
-Achievement Yousk2 : apparaît quand quelqu’un crafte une potion.
+# Easter eggs
+* Achievement OEdipe : tuer quelqu’un dans un combat avec un effet Blindness. 
+* Achievement Yousk2 : apparaît quand quelqu’un crafte une potion.
 
-Conditions de victoire
-1) Humains
+# Conditions de victoire
+## 1) Humains 
 Une équipe gagne quand elle est la dernière à survivre.
-2) Minotaure
+## 2) Minotaure
 Le Minotaure et ses minions vainquent une fois tous les humains morts. Ils pourront se délecter de leurs restes avec avidité.
-Aide aux crafts
+# Aide aux crafts
 
 Via la commande /wiki, les joueurs pourront voir quels sont les crafts pour invoquer chaque Dieu, leurs bonus, les règles des événements aléatoires et autres.
 
