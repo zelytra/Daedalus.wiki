@@ -1,1 +1,5 @@
-All commands
+# Maze
+
+# Debug
+
+# 
