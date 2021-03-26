@@ -30,9 +30,24 @@ This is the default maze configuration generation of the game. It can be changed
 |Day/Night Cycle|✔
 |Apple Drop Luck| 8%
 |GAP Absorption| ✔
+|Cutclean| ✔
 |TODO|TODO
 
-
+### Blocks Regenration
+|Blocks| Cooldown [secondes]
+|------|------
+|Coal|30
+|Iron|45
+|Gold| 120
+|Redstone| 85
+|Lapis| 120
+|Diamond| 300
+|Emerald| 240
+|Ancient Debris| -1
+|Divine Ore| 120
+|Obsidian| 60
+|Wood Leaves| 5
+|Wood| 5
 
 # Hard
 TODO
