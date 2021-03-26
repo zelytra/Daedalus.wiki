@@ -6,8 +6,8 @@
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Aphrodite's Heart|3|Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Demeter's Sickle|4| infliger Hunger II 10s à ses adversaires toutes les minutes| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Dionysos's Cup|5|Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes| minecraft:stick
-|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Divin Fragment|7|Item drop when mining divin ore. Needed to craft Divin Heart| phantom_membrane
-|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Divin Heart|8|Crafted item. Needed to craft one of all the gods totems| phantom_membrane
+|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Divine Fragment|7|Item drop when mining divin ore. Needed to craft Divin Heart| phantom_membrane
+|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Divine Heart|8|Crafted item. Needed to craft one of all the gods totems| phantom_membrane
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Zeus's Totem|9|Item needed to summon the god| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Poseidon's Totem|10|Item needed to summon the god| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Hades's Totem|11|Item needed to summon the god| minecraft:stick
