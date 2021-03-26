@@ -30,6 +30,8 @@ This is the default maze configuration generation of the game. It can be changed
 |Friendly Fire|✔
 |Day/Night Cycle|✔
 |Apple Drop Luck| 8%
+|GAP Absorption| ✔
+|TODO|TODO
 
 
 
