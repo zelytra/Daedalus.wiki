@@ -6,7 +6,7 @@ Chaque équipe devra s’équiper en survie, puis trouver trois items divins dan
 
 Des événements aléatoires pourront donner des bonus temporaires (de type potion, effets... ) ou permanents (comme du stuff) aux équipes.
 
-Équipes
+# Équipes
 ## 1) Description
 
 4 équipes de 3-4-5 joueurs avec un Dieu grec et ses Héros donnant un bonus individuel et collectif si dans les Héros sont proches de lui ;
