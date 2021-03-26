@@ -1,0 +1,7 @@
+# Configurations
+
+## Default
+
+## Hard
+
+## Easy
