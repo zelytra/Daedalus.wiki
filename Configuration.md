@@ -24,7 +24,7 @@ This is the default maze configuration generation of the game. It can be changed
 |Dungeon|10
 |Oracle|1
 
-### Strcutures
+### Parameters
 |Parameters| State
 |------|------
 |Friendly Fire|✔
