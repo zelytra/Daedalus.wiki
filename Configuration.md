@@ -31,6 +31,7 @@ This is the default maze configuration generation of the game. It can be changed
 |Apple Drop Luck| 8%
 |GAP Absorption| ✔
 |Cutclean| ✔
+|Regenration| ✔
 |TODO|TODO
 
 ### Blocks Regenration
