@@ -1,5 +1,6 @@
 # Items
-|Image|Name| CMD| Specifications| Vanilla Item  
+_*CMD : Custom Model Data_
+|Image|Name| CMD*| Specifications| Vanilla Item  
 |------|------|-----|-----|-----    
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Zeus's Lightning|1|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs| minecraft:stick
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hades's Scepter|2|Invocation de 2 wither squelettes toutes les 2 minutes| minecraft:stick
@@ -19,3 +20,10 @@
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:stick
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:stick
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:stick
+
+# Blocks
+|Image|Name| Specifications| Vanilla Item  
+|------|-----|-----|-----    
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|TODO| minecraft:pumpkin
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Golden Leaves|5% To loot a golden apple when breaking| minecraft:birch_leaves
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Ore|Loot divine fragment when is break | minecraft:end_stone
