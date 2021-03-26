@@ -1,7 +1,7 @@
 # Items
 |Image|Name| CMD| Specifications| Vanilla Item  
 |------|------|-----|-----|-----    
-|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Zeus's Lightning|1|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs| minecraft:stick
+|<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png">|Zeus's Lightning|1|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Hades's Scepter|2|Invocation de 2 wither squelettes toutes les 2 minutes| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Aphrodite's Heart|3|Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Demeter's Sickle|4| infliger Hunger II 10s à ses adversaires toutes les minutes| minecraft:stick
