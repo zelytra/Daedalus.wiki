@@ -1,5 +1,5 @@
 # Items
-|Image|Name| CMD| Specs| Vanilla Item  
+|Image|Name| CMD| Specifications| Vanilla Item  
 |------|------|-----|-----|-----    
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Zeus's Lightning|1|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs| minecraft:stick
 |<img src="https://github.com/zelytra/Daedalus/blob/master/img/test.png" width="32" align="center">|Hades's Scepter|2|Invocation de 2 wither squelettes toutes les 2 minutes| minecraft:stick
