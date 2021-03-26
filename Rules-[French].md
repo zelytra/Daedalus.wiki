@@ -212,7 +212,7 @@ Via une boussole custom, les joueurs pourront trouver les temples grâce à l’
 
 * Le Jardin des Hespérides : il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien !
 
-* Île de Circée : Circée est une magicienne puissante qui a le pouvoir de métamorphoser les hommes en animaux, en témoignera Ulysse. Dans son île (présente en réalité en cinq exemplaires), les joueurs trouveront de quoi se nourrir.
+* Île de Circé : Circé est une magicienne puissante qui a le pouvoir de métamorphoser les hommes en animaux, en témoignera Ulysse. Dans son île (présente en réalité en cinq exemplaires), les joueurs trouveront de quoi se nourrir.
 
 * Donjons : lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…).
 
