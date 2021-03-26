@@ -6,8 +6,9 @@ TO DO : Explain project
 * [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BFrench%5D)
 
 * [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
-* [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
 * [Gods](https://github.com/zelytra/Daedalus/wiki/Gods)
+* [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
+* [Loottable](https://github.com/zelytra/Daedalus/wiki/Loottable)
 
 * [Commands](https://github.com/zelytra/Daedalus/wiki/Commands)
 * [Maze generation](https://github.com/zelytra/Daedalus/wiki/Maze-generation)
