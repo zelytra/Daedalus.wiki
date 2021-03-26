@@ -1,0 +1,1 @@
+To do : traduct the french rules
