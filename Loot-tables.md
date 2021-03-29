@@ -14,6 +14,24 @@
 |leather|4%|
 |paper|4%|
 |wheat|4%|
+|feather|3%|
+|silex|3%|
+|arrow|3%|
+|glass_bottle|3%|
+|apple|2,9%|
+|iron_nugget|2%|
+|coal|2%|
+|book|2%|
+|pumpkin_seed|2%|
+|melon_seed|2%|
+|cocoa_beans|2%|
+|iron_ingot|1,5%|
+|golden_nugget|1%|
+|bucket|1%|
+|egg|1%|
+|bow|1%|
+|crossbow|1%|
+|shield|1%|
 # Mines
 |Item|Luck[%]|
 |-------|-------
