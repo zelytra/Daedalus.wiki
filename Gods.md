@@ -1,3 +1,4 @@
+# PAGE A TRADUIR
 ## 1) Invocation des Dieux et du Minotaure
 Cette invocation se déroule de la façon suivante  :
 
@@ -14,55 +15,24 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 |Dieu| Actif| Passif
 | ------|-----|-----|
 |Zeus|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs|<ul><li>Aucun dégât de chute</li><li> 3 coeurs de vie en plus</li>
+|Poséidon|<ul><li>Bottes en netherite Depth Strider III Protection III</li><li>Regeneration II dans l’eau</li><li>Trident Loyalty III Impaling III</li></ul>|<ul><li>Respiration infinie sous l’eau</li><li>Bottes en diamant Depth Strider II Protection II</li><li>1 coeur en plus</li><li>Trident Loyalty III pour chacun</li></ul>
+|Hadès|<ul><li>Invocation de 2 wither squelettes toutes les 2 minutes</li><li>5 s de Strength II après un kill</li><li>Résurrection d’un joueur* </li></ul>|<ul><li>L’équipe peut aller dans les Enfers </li><li>Fire Resistance</li><li>1 coeur en plus</li></ul>
+|Arès|<ul><li>Strength I</li><li>Plastron en netherite Thorns III Unbreaking III</li></ul>|<ul><li>10 secondes de Strength I et Speed I après chaque kill</li></ul>
+|Aphrodite|<ul><li>Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes</li></ul>|<ul><li>A chaque kill un joueur récupère 2 coeurs</li></ul>
+|Déméter|<ul><li>Regeneration I</li><li>Peut infliger Hunger II 10s à ses adversaires toutes les minutes</li></ul>|<ul><li>Double les minerais obtenus</li><li>Obtient 5 niveaux d’xp à chaque fin d’épisode</li><li>Saturation</li></ul>
+|Hermès|<ul><li>Speed II et Jump Boost I</li><li>Aucun dégât de chute</li><li>Randomise les inventaires des ennemis (sauf armures) toutes les 3 minutes</li></ul>|<ul><li>Speed I</li><li>Saturation</li><li>2 coeurs de vie en plus</li></ul>
+
+
+<ul><li></li></ul>
+||<ul><li></li></ul>|<ul><li></li></ul>
+
+### 
 
 
 
 
 
 
-
-
-
-|Poséidon|- Bottes en netherite Depth Strider III Protection III
-- Regeneration II dans l’eau
-- Trident Loyalty III Impaling III|Respiration infinie sous l’eau
-- Bottes en diamant Depth Strider II Protection II 
-1 coeur en plus
-Trident Loyalty III pour chacun
-
-
-
-### Hadès
-Invocation de 2 wither squelettes toutes les 2 minutes 5 s de Strength II après un kill 
-Résurrection d’un joueur* 
-L’équipe peut aller dans les Enfers 
-Fire Resistance
-1 coeur en plus
-
-### Arès
-Strength I
-Plastron en netherite Thorns III Unbreaking III
-10 secondes de Strength I et Speed I après chaque kill
-
-### Aphrodite
-Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes
-
-A chaque kill un joueur récupère 2 coeurs
-
-### Déméter
-Regeneration I
-Peut infliger Hunger II 10s à ses adversaires toutes les minutes
-Double les minerais obtenus
-Obtient 5 niveaux d’xp à chaque fin d’épisode
-Saturation
-
-### Hermès
-Speed II et Jump Boost I
-Aucun dégât de chute
-Randomise les inventaires des ennemis (sauf armures) toutes les 3 minutes
-Speed I
-Saturation
-2 coeurs de vie en plus
 
 ### Artémis
  Arc Power III Infinity 
