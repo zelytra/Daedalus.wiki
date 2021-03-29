@@ -30,27 +30,16 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 * : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire).
 
 ** : listes des différents effets et de leurs probabilités respectives :
-
-Tier I (65%)
-Tier II (15%)
-Instant Health I
-Instant Health II
-Night Vision 60s
-Night Visions 90s
-Speed I 60s
-Speed II 60s
-Strength I 45s
-Strength I 60s
-Regeneration I 20s
-Regeneration II 20s
-Fire Resistance 60s
-Fire Resistance 90s
-Jump Boost I 90s
-Jumps Boost II 90s
-Water Breathing 120s
-Water Breathing 120s
-Haste I 90s
-Haste II 120s
-/
-Invisibility 60s
+|Tier I [65%]|Tier II [15%]
+|------|------
+Instant Health I|Instant Health II
+Night Vision 60s|Night Visions 90s
+Speed I 60s|Speed II 60s
+Strength I 45s|Strength I 60s
+Regeneration I 20s|Regeneration II 20s
+Fire Resistance 60s|Fire Resistance 90s
+Jump Boost I 90s|Jumps Boost II 90s
+Water Breathing 120s|Water Breathing 120s
+Haste I 90s|Haste II 120s
+||Invisibility 60s
 
