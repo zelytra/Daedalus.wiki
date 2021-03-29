@@ -32,6 +32,20 @@
 |bow|1%|
 |crossbow|1%|
 |shield|1%|
+|iron_pickaxe|0,7%|
+|iron_axe|0,7%|
+|golden_ingot|0,5%|
+|iron_sword|0,5%|
+|experience_bottle|0,5%|
+|chainmail_helmet|0,3%|
+|chainmail_chestplate|0,3%|
+|chainmail_leggings|0,3%|
+|chainmail_boots|0,3%|
+|iron_helmet|0,1%|
+|iron_chestplate|0,1%|
+|iron_leggings|0,1%|
+|iron_boots|0,1%|
+|golden_apple|0,1%|
 # Mines
 |Item|Luck[%]|
 |-------|-------
