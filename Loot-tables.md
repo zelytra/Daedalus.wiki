@@ -1,8 +1,8 @@
 # Player's spawn
 |Item|Luck[%]|
 |-------|-------
-|cooked_porkchop|Luck[5%]|
-|cooked_fish|Luck[5%]|
+|cooked_porkchop|5%|
+|cooked_fish|5%|
 |-------|-------
 # Mines
 |Item|Luck[%]|
