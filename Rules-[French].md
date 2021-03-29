@@ -62,6 +62,7 @@ Concernant l’équipe du Minotaure, les joueurs n’ont qu'une seule vie (pas l
 A partir de l’épisode 6, les joueurs devront se rendre dans la zone du minotaure.
 
 # Dieux et Minotaure
+* [Gods list](https://github.com/zelytra/Daedalus/wiki/Gods)
 
 # Malédictions
 A partir de l’épisode 3, le Minotaure peut choisir de maudire une équipe d’humains. Il possède 4 malédictions et ne peut pas maudire une équipe deux fois. Lors d’une malédiction apparaît le message suivant : “Le Minotaure a maudit l’équipe [COULEUR] pour cet épisode”. 
