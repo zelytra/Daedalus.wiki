@@ -39,7 +39,7 @@ L’équipe peut aller dans les Enfers
 Fire Resistance
 1 coeur en plus
 
-### ## Arès
+### Arès
 Strength I
 Plastron en netherite Thorns III Unbreaking III
 10 secondes de Strength I et Speed I après chaque kill
@@ -73,20 +73,17 @@ Un livre Power II pour chaque joueur
 
 ### Athéna
 
-
 Épée en netherite Sharpness IV
 Bouclier Unbreakable
-
-# STRATÉGIE
 Tuer un mob (20% lvl1, 10% lvl 2, 5% lvl 3) ou un joueur (60% lvl1, 25% lvl2, 15% lvl 3) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité
 
 
-Dionysos
+### Dionysos
 Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes
 Boire des fioles d’eau permet d’obtenir un effet de potion aléatoire positif ** (80% de chance, et 25% de chances d’avoir en plus Nausea I pendant 5 secondes)
  
 
-Minotaure
+### Minotaure
 Tête de minotaure Protection IV et donnant Resistance II
 Une barre de vie supplémentaire
 Peut charger l’ennemi
