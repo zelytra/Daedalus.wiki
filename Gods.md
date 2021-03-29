@@ -1,4 +1,4 @@
-# PAGE A TRADUIR
+# PAGE À TRADUIRE
 ## 1) Invocation des Dieux et du Minotaure
 Cette invocation se déroule de la façon suivante  :
 
