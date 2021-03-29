@@ -1,9 +1,28 @@
 # Player's spawn
-## Loot 1 [20%]
+## cooked_porkchop [5%]
 |Item|Luck[%]|
 |-------|-------
-|stick|99
-## Loot 2 [80%]
+## Loot 1 [5%]
 |Item|Luck[%]|
-|-----|--------
-|stick|99
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
+## Loot 1 [5%]
+|Item|Luck[%]|
+|-------|-------
