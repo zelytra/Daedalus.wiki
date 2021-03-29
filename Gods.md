@@ -13,7 +13,7 @@ Chaque Dieu et le Minotaure possède un bonus individuel détaillé dans le tabl
 Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 
 |Dieu| Actif| Passif
-| ------|-----|-----|
+|------|-----|-----|
 |Zeus|Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs|<ul><li>Aucun dégât de chute</li><li> 3 coeurs de vie en plus</li>
 |Poséidon|<ul><li>Bottes en netherite Depth Strider III Protection III</li><li>Regeneration II dans l’eau</li><li>Trident Loyalty III Impaling III</li></ul>|<ul><li>Respiration infinie sous l’eau</li><li>Bottes en diamant Depth Strider II Protection II</li><li>1 coeur en plus</li><li>Trident Loyalty III pour chacun</li></ul>
 |Hadès|<ul><li>Invocation de 2 wither squelettes toutes les 2 minutes</li><li>5 s de Strength II après un kill</li><li>Résurrection d’un joueur* </li></ul>|<ul><li>L’équipe peut aller dans les Enfers </li><li>Fire Resistance</li><li>1 coeur en plus</li></ul>
@@ -21,46 +21,11 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 |Aphrodite|<ul><li>Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes</li></ul>|<ul><li>A chaque kill un joueur récupère 2 coeurs</li></ul>
 |Déméter|<ul><li>Regeneration I</li><li>Peut infliger Hunger II 10s à ses adversaires toutes les minutes</li></ul>|<ul><li>Double les minerais obtenus</li><li>Obtient 5 niveaux d’xp à chaque fin d’épisode</li><li>Saturation</li></ul>
 |Hermès|<ul><li>Speed II et Jump Boost I</li><li>Aucun dégât de chute</li><li>Randomise les inventaires des ennemis (sauf armures) toutes les 3 minutes</li></ul>|<ul><li>Speed I</li><li>Saturation</li><li>2 coeurs de vie en plus</li></ul>
-
-
-<ul><li></li></ul>
-||<ul><li></li></ul>|<ul><li></li></ul>
-
-### 
-
-
-
-
-
-
-
-### Artémis
- Arc Power III Infinity 
-Gagne un coeur d’absorption (pour 30 s) à chaque tir > 15 blocs
-Speed I
-Un livre Power II pour chaque joueur 
-
-
-### Athéna
-
-Épée en netherite Sharpness IV
-Bouclier Unbreakable
-Tuer un mob (20% lvl1, 10% lvl 2, 5% lvl 3) ou un joueur (60% lvl1, 25% lvl2, 15% lvl 3) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité
-
-
-### Dionysos
-Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes
-Boire des fioles d’eau permet d’obtenir un effet de potion aléatoire positif ** (80% de chance, et 25% de chances d’avoir en plus Nausea I pendant 5 secondes)
- 
-
-### Minotaure
-Tête de minotaure Protection IV et donnant Resistance II
-Une barre de vie supplémentaire
-Peut charger l’ennemi
-Resistance I
-5 coeurs supplémentaires
-Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)
-
+|Artémis|<ul><li>Arc Power III Infinity </li><li>Gagne un coeur d’absorption (pour 30 s) à chaque tir > 15 blocs</li></ul>|<ul><li>Speed I</li><li>Un livre Power II pour chaque joueur </li></ul>
+|Athéna|<ul><li>Épée en netherite Sharpness IV</li><li>Bouclier Unbreakable</li></ul>|<ul><li>Tuer un mob (20% lvl1, 10% lvl 2, 5% lvl 3) ou un joueur (60% lvl1, 25% lvl2, 15% lvl 3) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité</li></ul>
+|Dionysos|<ul><li>Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes</li></ul>|<ul><li>Boire des fioles d’eau permet d’obtenir un effet de potion aléatoire positif ** (80% de chance, et 25% de chances d’avoir en plus Nausea I pendant 5 secondes)</li></ul>
+||||
+|Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance II</li><li>Une barre de vie supplémentaire</li><li>Peut charger l’ennemi</li></ul>|<ul><li>Resistance I</li><li>5 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
 
 * : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire).
 
