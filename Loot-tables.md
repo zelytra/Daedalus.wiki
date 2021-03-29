@@ -84,6 +84,13 @@
 |anvil|0,5%|
 |enchanted_book[Unbreaking II]|0,5%|
 |enchanted_book[Sharpness I]|0,5%|
+|enchanted_book[Power I]|0,5%|
+|enchanted_book[Protection I]|0,5%|
+|iron_helmet|0,4%|
+|iron_chestplate|0,4%|
+|iron_leggings|0,4%|
+|iron_boots|0,4%|
+|golden_apple|0,1%|
 # Temples
 |Item|Luck[%]|
 |-------|-------
