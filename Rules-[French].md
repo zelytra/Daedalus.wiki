@@ -28,37 +28,36 @@ Les joueurs choisissent eux-mêmes les équipes en début de partie dans un lobb
 
 Le Labyrinthe est situé dans une enclave de montagnes, il s’agit d’un carré de 1200 blocs de côté.
 
-Chaque équipe possède un “camp” de base qui leur servira de spawn, où ils peuvent construire comme ils veulent (uniquement leur équipe). Dans le labyrinthe, on peut poser des blocs jusqu’à la couche y=100.
+Chaque équipe possède un “camp” de base qui leur servira de spawn, où ils peuvent construire comme ils veulent (uniquement leur équipe). Dans le labyrinthe, on peut poser des blocs jusqu’à la hauteur maximale des murs moins 5 blocs.
 
-Dans le labyrinthe seront générées des mines à ciel ouvert où trouver des ressources pour se stuffer, ainsi que de nombreux donjons gardés par des monstres sont présents et permettent d’obtenir du stuff et de la nourriture.
+Dans le labyrinthe seront générées différentes structures aléatoires, comme des mines à ciel ouvert, de nombreux donjons gardés par des monstres, des îles permettant d'avoir de la nourriture, etc. 
 
-Il y aura aussi les Temples, permettant d’invoquer les différents Dieux. 
+Il y aura aussi les temples, permettant d’invoquer les différents Dieux. 
 
-Enfin, le centre du labyrinthe correspond à la zone du Minotaure dont il ne peut sortir pendant le premier épisode (soit 20 minutes) : ces terres sont maudites (biome End). Il y trouvera de quoi commencer sa survie tranquillement. 
+Enfin, le centre du labyrinthe correspond à la zone du Minotaure dont il ne peut sortir pendant le premier épisode (soit 20 minutes). Il y trouvera de quoi commencer sa survie tranquillement. 
 
-Le cycle jour-nuit est désactivé : nuit éternelle et effet de nightvision pour tous les joueurs.
 ## 2) Mobs
-Leur spawn est activé, et on retrouve aux temples des mobs customisés. Tuer les gardiens des Temples permettra d’obtenir le composant final nécessaire à l’invocation de chaque Dieu.
+Leur spawn est activé, et on retrouve aux donjons des mobs customisés. 
+
+Quant aux temples, ceux-ci sont gardés par un Gardien (un équivalent de mini-boss) qui lootera le "coeur divin", item nécessaire au craft du totem d'invocation de chaque Dieu.
+
 ## 3) PvP et régénération  
-La régénération de la vie est activée, et tous les joueurs possèdent deux barres de vie initialement. Le PvP est de type 1.8, auquel se rajouteront les différents bonus des équipes. Il est activé dès le début de la partie, le TK (team-kill) étant désactivé ainsi que la canne à pêche.
+La régénération de la vie est activée, et tous les joueurs possèdent deux barres de vie initialement. Elle est de type 1.8, comme le PvP. 
+Celui-ci est activé dès le début de la partie, le TK (team-kill) étant désactivé ainsi que la canne à pêche.
 
-
-
+A noter que tous les joueurs sont invulnérables le temps que l'équipe au centre choisisse qui sera le Minotaure (5 minutes max, sinon choix aléatoire parmi l'équipe).
 
 ## 4) Mort
 Lorsqu’un joueur humain meurt, il perd ses attributs (Dieu ou Héros) et est automatiquement mis en spectateur et son aventure se termine dans les cas suivants :
+- s’il est tué par le Minotaure et ses sbires ;
+- s’il est tué par d’autres joueurs ou par un mob après la mort du Minotaure.
 
-
-s’il est tué par le Minotaure et ses sbires ;
-
-
-s’il est tué par d’autres joueurs après la mort du Minotaure.
-
-Il pourra cependant être ressuscité par l’équipe d’Hadès et rejoindre celle-ci, si il y en a une et si elle se rend aux Enfer (voir IV-2).
+Il pourra cependant être ressuscité par l’équipe d’Hadès et rejoindre celle-ci (s'il y a une équipe d'Hadès en jeu) après sa mort (voir détails dans la section "Dieux").
 
 Dans les autres cas, le joueur réapparaît à son camp de base.
 
-Concernant l’équipe du Minotaure, les joueurs n’ont pas le droit de respawn s’ils sont tués par des humains.
+Concernant l’équipe du Minotaure, les joueurs n’ont qu'une seule vie (pas le droit de respawn).
+
 ## 5) Assaut
 A partir de l’épisode 6, les joueurs devront se rendre dans la zone du minotaure.
 
@@ -66,12 +65,12 @@ A partir de l’épisode 6, les joueurs devront se rendre dans la zone du minota
 ## 1) Invocation des Dieux et du Minotaure
 Cette invocation se déroule de la façon suivante  :
 
-
-Au cours des premières phases du jeu (minage, exploration), les joueurs trouveront les items (dont les items divins) permettant de crafter le totem invoquant chaque Dieu (les différents crafts seront accessibles in game). 
+Au cours des premières phases du jeu (minage, exploration), les joueurs trouveront les items (dont les items divins, minerai custom rajouté) permettant de crafter le totem invoquant chaque Dieu (les différents crafts seront accessibles in game). 
 
 Au niveau du temple, le Gardien (mobs custom énervé) droppera un cœur divin à sa mort, item présent sur chaque craft de totem. La personne activant le totem dans le temple (en faisant click droit sur l’autel) devient Dieu. Un message apparaîtra dans le tchat et dira par exemple “Une équipe s’est attiré les faveurs de Dionysos !”.
 
-Concernant le Minotaure, son équipe reçoit directement l’item pour l’invoquer en début de partie.
+Concernant le Minotaure, son équipe reçoit directement l’item pour l’invoquer en début de partie. Ils ont 5 minutes pour choisir quel joueur sera Minotaure, après ce délai le plugin choisira aléatoirement.
+
 ## 2) Bonus des Dieux et du Minotaure
 Chaque Dieu et le Minotaure possède un bonus individuel détaillé dans le tableau ci-dessous en plus du bonus collectif passif (sauf si même bonus du Dieu mais qui est plus fort, ex : Hermès). 
 Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
