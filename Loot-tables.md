@@ -50,46 +50,38 @@
 |Item|Luck[%]|
 |-------|-------
 |coal|6%|
-|iron_ingot|5%|
-|oak_planks|5%|
-|stick|5%|
-|silex|5%|
-|feather|5%|
+|iron_ingot|6%|
+|oak_planks|6%|
+|stick|6%|
+|silex|6%|
+|feather|6%|
 |cooked_porkchop|5%|
 |cooked_beef|4,9%|
 |redstone|4,5%|
-|golden_ingot|3,5%|
-|lapis_lazuli|3%|
+|golden_ingot|4%|
+|lapis_lazuli|3,5%|
 |string|3%|
 |bow|3%|
 |crossbow|3%|
 |arrow|3%|
 |shield|3%|
+|iron_pickaxe|3%|
+|iron_axe|3%|
 |emerald|2,5%|
 |glass_bottle|2,5%|
-|iron_pickaxe|2,5%|
-|iron_axe|2,5%|
 |leather|2%|
 |paper|2%|
 |enchanted_book[Efficiency I]|2%|
 |enchanted_book[Unbreaking I]|2%|
 |diamond|1,5%|
-|chainmail_helmet|1,5%|
-|chainmail_chestplate|1,5%|
-|chainmail_leggings|1,5%|
-|chainmail_boots|1,5%|
 |iron_sword|1,5%|
-|book|1%|
+|book|1,5%|
 |enchanted_book[Efficiency II]|1%|
 |anvil|0,5%|
 |enchanted_book[Unbreaking II]|0,5%|
 |enchanted_book[Sharpness I]|0,5%|
 |enchanted_book[Power I]|0,5%|
 |enchanted_book[Protection I]|0,5%|
-|iron_helmet|0,4%|
-|iron_chestplate|0,4%|
-|iron_leggings|0,4%|
-|iron_boots|0,4%|
 |golden_apple|0,1%|
 # Temples
 |Item|Luck[%]|
