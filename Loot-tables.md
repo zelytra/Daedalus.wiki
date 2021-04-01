@@ -15,7 +15,7 @@
 |paper|4%|
 |wheat|4%|
 |feather|3%|
-|silex|3%|
+|flint|3%|
 |arrow|3%|
 |glass_bottle|3%|
 |apple|2,9%|
@@ -53,7 +53,7 @@
 |iron_ingot|6%|
 |oak_planks|6%|
 |stick|6%|
-|silex|6%|
+|flint|6%|
 |feather|6%|
 |cooked_porkchop|5%|
 |cooked_beef|4,9%|
