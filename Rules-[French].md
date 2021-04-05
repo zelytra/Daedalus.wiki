@@ -42,7 +42,7 @@ Leur spawn est activé, et on retrouve aux donjons des mobs customisés.
 Quant aux temples, ceux-ci sont gardés par un Gardien (un équivalent de mini-boss) qui lootera le "coeur divin", item nécessaire au craft du totem d'invocation de chaque Dieu.
 
 ## 3) PvP et régénération  
-La régénération de la vie est activée, et tous les joueurs possèdent deux barres de vie initialement. Elle est de type 1.8, comme le PvP. 
+La régénération de la vie est activée, et les Dieux possèdent une barre de vie et demi après invocation (10 cœurs pour tout le monde initialement). Elle est de type 1.8, comme le PvP. 
 Celui-ci est activé dès le début de la partie, le TK (team-kill) étant désactivé ainsi que la canne à pêche.
 
 A noter que tous les joueurs sont invulnérables le temps que l'équipe au centre choisisse qui sera le Minotaure (5 minutes max, sinon choix aléatoire parmi l'équipe).
@@ -57,6 +57,8 @@ Il pourra cependant être ressuscité par l’équipe d’Hadès et rejoindre ce
 Dans les autres cas, le joueur réapparaît à son camp de base.
 
 Concernant l’équipe du Minotaure, les joueurs n’ont qu'une seule vie (pas le droit de respawn).
+
+Note : si un Dieu meurt et respawn, il garde l'item lui donnant son actif s'il en a un (exemple : l'éclair de Zeus). Si il meurt définitivement, l'item donnant l'actif disparaît. 
 
 ## 5) Assaut
 A partir de l’épisode 6, les joueurs devront se rendre dans la zone du minotaure.
