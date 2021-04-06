@@ -20,10 +20,10 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:stick
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:stick
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:stick
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|TODO| minecraft:pumpkin
 
 # Blocks
 |Image|Name| Specifications| Vanilla Item  
 |------|-----|-----|-----    
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|TODO| minecraft:pumpkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Golden Leaves|5% To loot a golden apple when breaking| minecraft:birch_leaves
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Ore|Loot divine fragment when is break | minecraft:end_stone
