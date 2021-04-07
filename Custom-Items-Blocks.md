@@ -7,7 +7,7 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Aphrodite's Heart|3|Inflige Weakness I et Blindness V aux ennemis proches pendant 5 secondes (r = 10 blocs), activable toutes les minutes| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Demeter's Sickle|4| infliger Hunger II 10s à ses adversaires toutes les minutes| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Cup|5|Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|6|Casque du minautore| minecraft:pumpkin
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|6|Casque du minautore| minecraft:carved_pumkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Fragment|7|Item drop when mining divin ore. Needed to craft Divin Heart| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Heart|8|Crafted item. Needed to craft one of all the gods totems| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Zeus's Totem|9|Item needed to summon the god| minecraft:phantom_membrane
@@ -21,7 +21,7 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Redbull donne des ailes| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Redbull donne des ailes| minecraft:carved_pumkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Cursed item| minecraft:phantom_membrane
 
 
