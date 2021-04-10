@@ -22,7 +22,8 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Redbull donne des ailes| minecraft:carved_pumkin
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Cursed item| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 60 secondes) ;
+| minecraft:phantom_membrane
 
 
 # Blocks
