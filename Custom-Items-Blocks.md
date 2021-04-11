@@ -21,7 +21,7 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Redbull donne des ailes| minecraft:carved_pumkin
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Charge dans une direction et ejecte tout les joueurs en leurs appliquant 2 coeurs de damage. Cooldown de 30 secondes| minecraft:carved_pumkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Lors de la malédiction de Méduse, tous les joueurs de l’équipe deviennent une gorgone (casque remplacé par la tête custom). Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 60 secondes) ;| minecraft:phantom_membrane
 
 
