@@ -49,6 +49,8 @@ This is the default maze configuration generation of the game. It can be changed
 |Obsidian| 60
 |Wood Leaves| 5
 |Wood| 5
+|Stone| 5
+
 
 # Hard
 TODO
