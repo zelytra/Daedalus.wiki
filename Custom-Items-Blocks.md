@@ -10,17 +10,17 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Head|6|Casque du minautore| minecraft:carved_pumkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Fragment|7|Item drop when mining divin ore. Needed to craft Divin Heart| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Divine Heart|8|Crafted item. Needed to craft one of all the gods totems| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Zeus's Totem|9|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Poseidon's Totem|10|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hades's Totem|11|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Ares's Totem|12|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Aphrodite's Totem|13|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Demeter's Totem|14|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hermes's Totem|15|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Artemis's Totem|16|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:phantom_membrane
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:phantom_membrane
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Zeus's Totem|9|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Poseidon's Totem|10|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hades's Totem|11|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Ares's Totem|12|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Aphrodite's Totem|13|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Demeter's Totem|14|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hermes's Totem|15|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Artemis's Totem|16|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Athenas's Totem|17|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Dionysos's Totem|18|Item needed to summon the god| minecraft:totem_of_undying
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Totem|19|Item needed to summon the gods| minecraft:totem_of_undying
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Minotaur's Charge|20|Charge dans une direction et ejecte tout les joueurs croisée dans son chemin en leurs appliquant 2 coeurs de damage. Cooldown de 30 secondes| minecraft:carved_pumkin
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Lors de la malédiction de Méduse, tous les joueurs de l’équipe deviennent une gorgone (casque remplacé par la tête custom). Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 60 secondes) ;| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hermes TrucBidule|22|Randomise l'inventaire de ses ennemies (3min de cooldown) | minecraft:phantom_membrane
