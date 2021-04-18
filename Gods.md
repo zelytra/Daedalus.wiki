@@ -27,7 +27,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 ||||
 |Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance II</li><li>Une barre de vie supplémentaire</li><li>Peut charger l’ennemi</li></ul>|<ul><li>Resistance I</li><li>5 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
 
-* : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire).
+* : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire). Au bout de 20 minutes d'attente, le joueur attendant sa résurrection peut décider de quitter la partie. 
 
 ** : listes des différents effets et de leurs probabilités respectives :
 |Tier I [65%]|Tier II [15%]
