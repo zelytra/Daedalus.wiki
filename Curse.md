@@ -1,8 +1,8 @@
 # Curse
-Durée de 20 minutes (1 épisode) et appliqué par le minotaure. Il possède le choix de l'équipe et du curse à appliqué mais ne peut maudire deux fois la même équipe.
+Durée de 20 minutes (1 épisode) et appliqué par le minotaure. Il possède le choix de l'équipe et de la malédiction à appliquer mais ne peut maudire deux fois la même équipe.
 
 ## Medusa curse
-tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 10 secondes).
+Tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 10 secondes).
 
 ## Chronos curse
 Slowness 1 sur toute une équipe
