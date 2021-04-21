@@ -30,7 +30,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 * : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire). Au bout de 20 minutes d'attente, le joueur attendant sa résurrection peut décider de quitter la partie. 
 
 ** : listes des différents effets et de leurs probabilités respectives :
-|Tier I [65%]|Tier II [15%]
+|Tiers I [80%]|Tiers II [20%]
 |------|------
 Instant Health I|Instant Health II
 Night Vision 60s|Night Visions 90s
