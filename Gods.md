@@ -65,5 +65,5 @@ Protection I | Protection II | Protection III
 Quick Charge I | Quick Charge II | Quick Charge III
 Sharpness I | Sharpness II | Sharpness III
 Sweeping Edge I | Sweeping Edge II | Sweeping Edge III
- | Thorns I | Thorns II
+|| Thorns I | Thorns II
 Unbreaking I | Unbreaking II | Unbreaking III
