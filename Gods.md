@@ -43,10 +43,27 @@ Water Breathing 120s|Water Breathing 120s
 Haste I 90s|Haste II 120s
 ||Invisibility 60s
 
-*** : listes des différents tier de livre enchant :
+*** : listes des différents Tiers de livre enchant :
 |Tiers I [MOB: 15%][PLAYER : 60%]|Tiers II [MOB : 5%][PLAYER : 25%]|Tiers III [MOB : 1%][PLAYER : 15%]
 |------|------|------
+Depht Strider I | Depht Strider II | Depht Strider III
+Efficiency I | Efficiency II | Efficiency III
+Feather Falling I | Feather Falling II | Feather Falling III
+|| Fire Aspect I
+Fire Protection I | Fire Protection II | Fire Protection III
+|| Flame
+|| Infinity
+| Knockback I | Knockback II
+Luck of the Sea I | Luck of the Sea II | Luck of the Sea III
+Lure I | Lure II | Lure III
+| Multishot |
+Picercing I | Picercing II | Picercing III
+Power I | Power II | Power III
+Projectile Protection I | Projectile Protection II | Projectile Protection III
+Protection I | Protection II | Protection III
+| Punch I | Punch II
+Quick Charge I | Quick Charge II | Quick Charge III
 Sharpness I | Sharpness II | Sharpness III
-
-
-
+Sweeping Edge I | Sweeping Edge II | Sweeping Edge III
+| Thorns I | Thorns II
+Unbreaking I | Unbreaking II | Unbreaking III
