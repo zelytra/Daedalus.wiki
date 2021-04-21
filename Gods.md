@@ -49,19 +49,19 @@ Haste I 90s|Haste II 120s
 Depht Strider I | Depht Strider II | Depht Strider III
 Efficiency I | Efficiency II | Efficiency III
 Feather Falling I | Feather Falling II | Feather Falling III
-|| Fire Aspect I
+||| Fire Aspect I
 Fire Protection I | Fire Protection II | Fire Protection III
-|| Flame
-|| Infinity
+||| Flame
+||| Infinity
 | Knockback I | Knockback II
 Luck of the Sea I | Luck of the Sea II | Luck of the Sea III
 Lure I | Lure II | Lure III
-| Multishot |
+|| Multishot |
 Picercing I | Picercing II | Picercing III
 Power I | Power II | Power III
 Projectile Protection I | Projectile Protection II | Projectile Protection III
 Protection I | Protection II | Protection III
-| Punch I | Punch II
+|| Punch I | Punch II
 Quick Charge I | Quick Charge II | Quick Charge III
 Sharpness I | Sharpness II | Sharpness III
 Sweeping Edge I | Sweeping Edge II | Sweeping Edge III
