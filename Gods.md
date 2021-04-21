@@ -22,7 +22,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 |Déméter|<ul><li>Regeneration I</li><li>Peut infliger Hunger II 10s à ses adversaires toutes les minutes</li></ul>|<ul><li>Double les minerais obtenus</li><li>Obtient 5 niveaux d’xp à chaque fin d’épisode</li><li>Saturation</li></ul>
 |Hermès|<ul><li>Speed II & double jump</li><li>Aucun dégât de chute</li><li>Randomise les inventaires des ennemis (sauf armures) toutes les 3 minutes</li></ul>|<ul><li>Speed I</li><li>Saturation</li><li>2 coeurs de vie en plus</li></ul>
 |Artémis|<ul><li>Arc Power III Infinity Unbreakable</li><li>Gagne un coeur d’absorption (pour 30 s) à chaque tir > 15 blocs</li></ul>|<ul><li>Speed I</li><li>Un livre Power II</li></ul>
-|Athéna|<ul><li>Épée en netherite Sharpness IV</li><li>Bouclier Unbreakable</li></ul>|<ul><li>Tuer un mob (20% lvl1, 10% lvl 2, 5% lvl 3) ou un joueur (60% lvl1, 25% lvl2, 15% lvl 3) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité</li></ul>
+|Athéna|<ul><li>Épée en netherite Sharpness IV</li><li>Bouclier Unbreakable</li></ul>|<ul><li>Tuer un mob (20% tier 1, 10% tier 2, 5% tier 3) ou un joueur (60% lvl1, 25% lvl2, 15% lvl 3) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité***</li></ul>
 |Dionysos|<ul><li>Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes</li></ul>|<ul><li>Boire des fioles d’eau permet d’obtenir un effet de potion aléatoire positif ** (80% de chance, et 25% de chances d’avoir en plus Nausea I pendant 5 secondes)</li></ul>
 ||||
 |Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance II</li><li>Une barre de vie supplémentaire</li><li>Peut charger l’ennemi</li></ul>|<ul><li>Resistance I</li><li>5 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
@@ -42,4 +42,11 @@ Jump Boost I 90s|Jumps Boost II 90s
 Water Breathing 120s|Water Breathing 120s
 Haste I 90s|Haste II 120s
 ||Invisibility 60s
+
+*** : listes des différents tier de livre enchant :
+|Tier I [MOB->15%][PLAYER->60%]|Tier II [MOB->5%][PLAYER->25%]|Tier III [MOB->1%][PLAYER->15%]
+|------|------|------
+Sharpness I | Sharpness II | Sharpness III
+
+
 
