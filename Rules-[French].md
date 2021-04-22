@@ -77,9 +77,8 @@ Ces malédictions sont :
 
 * Malédiction de Tantale : les joueurs de l’équipe ne peuvent plus manger pendant l’épisode (sauf une fois à la moitié de l’épisode). CHEH !
 
-# Endroits spécifiques et événements
-Durant le jeu, des événements aléatoires surviendront au début de ou pendant certains épisodes, rendant chaque partie unique ! Ces événements peuvent survenir dans des lieux particuliers, lieux qui peuvent aussi avoir d’autres fonctionnalités.
-## 1) Lieux d’intérêt
+# Endroits spécifiques
+
 Les mines à ciel ouvert : générées aléatoirement dans le labyrinthe, elles permettront aux joueurs de récolter des minerais afin de se stuffer pendant la partie. Elles donneront 1 à 2 items divins selon votre chance. (15)
 
 * Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures, potions). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
@@ -95,15 +94,10 @@ Via une boussole custom, les joueurs pourront trouver les temples grâce à l’
 * Donjons : lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…).
 
 * Oracle : lorsqu’une équipe d’humains s’y rend, elle peut faire apparaître les coordonnées du Dieu d’une autre équipe ou du Minotaure toutes les minutes via un item. Pour cela, il faudra...
-## 2) Événements aléatoires
-Ils surviendront aléatoirement entre l’épisode 2 et 5 (un événement en début d’épisode, disponible jusqu’à l’épisode suivant).
 
+* Forge des cyclopes : A DETAILLER
 
-* Retour d’Ulysse : un autel est présent à chaque camp de base (dont le spawn du Minotaure) et permet de se téléporter dans une zone d’épreuve, en échange d’une pomme d’or. A partir de l’épisode [?], un seul joueur par équipe peut être téléporté. Il recevra un arc custom et essayera d’atteindre une cible difficile d’accès (nous n’en dirons pas plus). 
-S’il réussit, il obtiendra un arc Infinity. Dans les deux cas, il sera téléporté à l’autel après l’épreuve.
-
-* Un Event donnant une unique pomme de Notch ?
-* Une quête du style "retrouvez le Nectar perdu de l’Olympe” et le ramener à une structure existante / une nouvelle structure, en échange d’un bonus (effet, loot ?)
+* Antre de Circée : A DETAILLER
 
 # Easter eggs
 * Achievement OEdipe : tuer quelqu’un dans un combat avec un effet Blindness. 
@@ -118,4 +112,4 @@ Le Minotaure et ses minions vainquent une fois tous les humains morts. Ils pourr
 
 Via la commande /wiki, les joueurs pourront voir quels sont les crafts pour invoquer chaque Dieu, leurs bonus, les règles des événements aléatoires et autres.
 
-Les potions de niveau II sont désactivées ainsi que les potions de force.
+Les potions ne sont pas craftables par les joueurs.
