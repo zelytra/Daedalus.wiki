@@ -18,7 +18,7 @@ This is the default maze configuration generation of the game. It can be changed
 |------|------
 |Temples|6
 |Mines|15
-|Garden of the Hesperides|1
+|Hesperides's Garden|1
 |Circee Island|5
 |Dungeon|10
 |Oracle|1
