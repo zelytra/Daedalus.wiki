@@ -46,6 +46,7 @@
 |iron_leggings|0,1%|
 |iron_boots|0,1%|
 |golden_apple|0,1%|
+
 # Mines
 |Item|Luck[%]|
 |-------|-------
@@ -83,6 +84,56 @@
 |enchanted_book[Power I]|0,5%|
 |enchanted_book[Protection I]|0,5%|
 |golden_apple|0,1%|
+
+# Dungeons
+|Item|Luck[%]|
+|-------|-------
+|oak_planks|6%|
+|stick|5%|
+|arrow (x10)|5%|
+|book|5%|
+|cooked_beef|4%|
+|cooked_chiken|4%|
+|cooked_porkchop|4%|
+|spectral_arrow (x5)|4%|
+|shield|4%|
+|experience_bottle (x5)|4%|
+|crossbow|3,4%|
+|bow|3%|
+|tipped_arrow [Slowness I 11s]|3%|
+|tipped_arrow [Weakness I 11s]|3%|
+|golden_sword|3%|
+|enchanted_book[Power I]|2%|
+|tipped_arrow[Slowness I 30s]|2%|
+|tipped_arrow[Instant Damage I]|2%|
+|tipped_arrow[Poison I 5s]|2%|
+|tipped_arrow[Slowness I 30s]|2%|
+|enchanted_book[Unbreaking I]|2%|
+|iron_sword|2%|
+|enchanted_book[Knockback I]|2%|
+|diamond|2%|
+|experience_bottle (x20)|2%|
+|enchanted_book[Multishot]|2%|
+|enchanted_book[Piercing I]|2%|
+|enchanted_book[Quick Charge I]|2%|
+|tipped_arrow[Instant Damage II]|1%|
+|tipped_arrow[Poison I 11s]|1%|
+|iron_helmet|1%|
+|iron_chestplate|1%|
+|iron_leggings|1%|
+|iron_boots|1%|
+|enchanted_book[Protection I]|1%|
+|enchanted_book[Projectile Protection I]|1%|
+|enchanted_book[Sharpness I]|1%|
+|enchanted_book[Piercing II]|1%|
+|enchanted_book[Quick Charge II]|1%|
+|golden_apple|0,5%|
+|enchanted_book[Punch I]|0,5%|
+|enchanted_book[Protection II]|0,5%|
+|enchanted_book[Projectile Protection II]|0,5%|
+|enchanted_book[Sharpness II]|0,5%|
+|enchanted_book[Flame]|0,1%|
+
 # Temples
 |Item|Luck[%]|
 |-------|-------
