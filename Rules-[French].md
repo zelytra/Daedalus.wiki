@@ -85,7 +85,7 @@ Ces malédictions sont :
 
 Via une boussole custom, les joueurs pourront trouver les temples grâce à l’orientation et la distance indiquées. 
 
-* Les Enfers : il s’agit d’un nether custom où seule l’équipe d’Hadès peut aller, et réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
+* Les Enfers : seule l’équipe d’Hadès peut y aller, pour réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
 
 * Le Jardin des Hespérides : il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien !
 
