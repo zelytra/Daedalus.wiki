@@ -81,7 +81,7 @@ Ces malédictions sont :
 
 * Les mines à ciel ouvert : générées aléatoirement dans le labyrinthe, elles permettront aux joueurs de récolter des minerais afin de se stuffer pendant la partie. Elles donneront 1 à 2 items divins selon votre chance (15% de chance d'en drop deux).
 
-* Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures, potions). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
+* Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures...). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
 
 Via une boussole custom, les joueurs pourront trouver les temples grâce à l’orientation et la distance indiquées. 
 
