@@ -58,14 +58,14 @@
 ## Artémis
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/bow.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/crossbow.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/bow.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/crossbow_standby.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/arrow.png)x16|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/arrow.png)x16||
 
 ## Athéna
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/echanting_table.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/echanting_table_side.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/bookshelf.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/bookshelf.png)||
 
