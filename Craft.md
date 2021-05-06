@@ -65,7 +65,7 @@
 ## Athéna
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/echanting_table_side.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/enchanting_table_side.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/bookshelf.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/bookshelf.png)||
 
