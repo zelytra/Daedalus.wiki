@@ -50,7 +50,6 @@ This is the default maze configuration generation of the game. It can be changed
 |Wood Leaves| 5
 |Wood| 5
 |Stone| 5
-|Cobblestone| 5
 
 
 # Hard
