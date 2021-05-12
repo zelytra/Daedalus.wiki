@@ -75,3 +75,10 @@
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/glass_bottle.png)x32|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/glass_bottle.png)x32||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x5|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x5||
+
+## Divine Compass
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/iron_block.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/compass.png)
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/silex.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone.png)x4|![item](https://github.com/zelytra/Daedalus/blob/master/img/silex.png)||
