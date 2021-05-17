@@ -22,7 +22,7 @@ Circé est une magicienne puissante qui a le pouvoir de métamorphoser les homme
 Lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…).
 
 # Oracle 
-Lorsqu’une équipe d’humains s’y rend, elle peut faire apparaître les coordonnées du Dieu d’une autre équipe ou du Minotaure toutes les minutes via un item. Pour cela, il faudra... A DETAILLER
+A DETAILLER
 
 # Forge des cyclopes
 A DETAILLER
