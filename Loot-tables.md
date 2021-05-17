@@ -88,23 +88,22 @@
 # Dungeons
 |Item|Luck[%]|
 |-------|-------
-|oak_planks x4|4%|
+|oak_planks x4|5%|
+|cooked_porkchop x5|5%|
+|cooked_beef x5|5%|
+|cooked_porkchop x5|5%|
+|stick x2|5%|
 |arrow (x10)|4%|
-|cooked_beef x5|4%|
-|cooked_chiken x5|4%|
-|cooked_porkchop x5|4%|
 |golden_apple|4%|
-|book|3%|
 |spectral_arrow (x5)|3%|
 |shield|3%|
 |experience_bottle (x5)|3%|
-|stick|3%|
-|bow|3%|
 |tipped_arrow [Slowness I 11s]|3%|
 |tipped_arrow [Weakness I 11s]|3%|
-|golden_sword|3%|
-|potion [Instant Health I]|3%|
-|crossbow|2,9%|
+|book x2|2%|
+|bow|2%|
+|golden_sword|2%|
+|potion [Instant Health I] x3|2%|
 |enchanted_book[Power I]|2%|
 |tipped_arrow[Slowness I 30s]|2%|
 |tipped_arrow[Instant Damage I]|2%|
@@ -120,6 +119,7 @@
 |enchanted_book[Protection I]|2%|
 |enchanted_book[Projectile Protection I]|2%|
 |enchanted_book[Sharpness I]|2%|
+|crossbow|1%|
 |diamond|1%|
 |tipped_arrow[Instant Damage II]|1%|
 |iron_helmet|1%|
@@ -131,7 +131,7 @@
 |enchanted_book[Protection II]|1%|
 |enchanted_book[Projectile Protection II]|1%|
 |enchanted_book[Sharpness II]|1%|
-|splash_potion x3 [Instant Health I]|3%|
+|splash_potion x5 [Instant Health I]|0,9%|
 |enchanted_book[Punch I]|0,5%|
 |tipped_arrow[Poison I 11s]|0,5%|
 |enchanted_book[Flame]|0,1%|
