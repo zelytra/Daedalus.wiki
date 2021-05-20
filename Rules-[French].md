@@ -1,6 +1,6 @@
 # Présentation générale
 
-4 équipes d’un nombre équivalent de joueurs errent dans le Labyrinthe de Dédale, un piège pour tous les humains qui osent s’y aventurer. Leur but ? Éliminer le Minotaure et ses minions, puis être la seule équipe à sortir vivante du Labyrinthe, en possession du fil d’Ariane ! Les créatures infernales devront elles décimer toute forme de vie et retrouver elles-aussi ledit fil. 
+4 équipes d’un nombre équivalent de joueurs errent dans le Labyrinthe de Dédale, un piège pour tous les humains qui osent s’y aventurer. Leur but ? Éliminer le Minotaure et ses minions, puis être la seule équipe à sortir vivante du Labyrinthe ! Les créatures infernales devront elles décimer toute forme de vie. 
 
 Chaque équipe devra s’équiper en survie, puis trouver trois items divins dans le labyrinthe pour invoquer un Dieu grec de son choix au temple correspondant. Il n’y a pas de redondance possible entre les Dieux. 
 
