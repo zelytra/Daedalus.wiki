@@ -85,12 +85,12 @@ Concernant l’équipe du Minotaure, seule la mort définitive leur est réserv�
 
 NB : si un Dieu meurt et réapparaît , il garde l'item lui donnant son actif s'il en a un (exemple : l'éclair de Zeus). S' il meurt définitivement, l'item donnant l'actif disparaît. 
 
-# Malédictions
+## Malédictions
 A partir de l’épisode 3, le Minotaure peut choisir de maudire une équipe d’humains. Il possède 4 [malédictions](https://github.com/zelytra/Daedalus/wiki/Curse) et ne peut pas maudire deux fois de suite la même équipe.
 
 
 
-# Succès
+## Succès
 * Achievement OEdipe : tuer quelqu’un dans un combat avec un effet Blindness. 
 * Achievement Yousk2 : apparaît quand quelqu’un crafte une potion.
 
