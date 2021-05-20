@@ -1,115 +1,98 @@
-# Présentation générale
+## Présentation générale
 
-4 équipes d’un nombre équivalent de joueurs errent dans le Labyrinthe de Dédale, un piège pour tous les humains qui osent s’y aventurer. Leur but ? Éliminer le Minotaure et ses minions, puis être la seule équipe à sortir vivante du Labyrinthe ! Les créatures infernales devront elles décimer toute forme de vie. 
-
-Chaque équipe devra s’équiper en survie, puis trouver trois items divins dans le labyrinthe pour invoquer un Dieu grec de son choix au temple correspondant. Il n’y a pas de redondance possible entre les Dieux. 
-
-Des événements aléatoires pourront donner des bonus temporaires (de type potion, effets... ) ou permanents (comme du stuff) aux équipes.
-
-# Équipes
-## 1) Description
-
-4 équipes de 3-4-5 joueurs avec un Dieu grec et ses Héros donnant un bonus individuel et collectif si dans les Héros sont proches de lui ;
+Daedalus est un projet qui vous ramènera en Grèce Antique. Quatre équipes humaines errent dans le labyrinthe de Dédale, la demeure austère du Minotaure et ses fidèles. La rencontre sera hostile, brutale et sans appel, à moins que nos amis mortels ne s'attirent les faveurs des dieux de l'Olympe. Une seule équipe pourra sortir vainqueur, mais qui ?
 
 
-1 équipe de 5-6-7 joueurs avec le Minotaure et ses minions, avec à nouveau un bonus individuel et collectif si les minions sont proches de lui.
-## 2) Mode de formation des équipes
+Lâchés dans le labyrinthe, vous devrez vous préparer à affronter toutes sortes d’ennemis en récupérant des ressources et composer votre propre équipement.
+
+Vous chercherez, avant tout affrontement avec le Minotaure et son équipe, à vous attirer les faveurs d’un dieu en réalisant une offrande dans l’un des 10 temples présents dans ce dédale.
 
 
-Les joueurs choisissent eux-mêmes les équipes en début de partie dans un lobby. Une fois les choix réalisés, le labyrinthe se générera sous les yeux ébahis des joueurs et ceux-ci seront téléportés à leurs camps de base respectifs. 
 
+## Équipes
 
+Le jeu compte 5 équipes toutes composées de 5 à 10 joueurs.
+
+Les 4 équipes humaines ont la possibilité d'invoquer un dieu grec chacune.
+Le joueur invoquant le dieu se voit attribuer ses pouvoirs, et confère à ses alliés des bonus collectifs.
+
+L’équipe du Minotaure, quant à elle, doit choisir en début de partie qui des joueurs portera le rôle-titre. Autrement, il sera sélectionné aléatoirement au bout de 5 minutes.
 
 
 
 
-# Map, survie et PvP
-## 1) Description de la map
+## Lancement de la partie
 
-Le Labyrinthe est situé dans une enclave de montagnes, il s’agit d’un carré de 1200 blocs de côté.
+Les équipes sont librement formées par les joueurs en début de partie dans un lobby. Une fois les équipes confirmées, le labyrinthe se générera sous les yeux ébahis des joueurs. Ces derniers seront ensuite téléportés à leurs camps de base respectifs.
 
-Chaque équipe possède un “camp” de base qui leur servira de spawn, où ils peuvent construire comme ils veulent (uniquement leur équipe). Dans le labyrinthe, on peut poser des blocs jusqu’à la hauteur maximale des murs moins 5 blocs.
 
-Dans le labyrinthe seront générées différentes structures aléatoires, comme des mines à ciel ouvert, de nombreux donjons gardés par des monstres, des îles permettant d'avoir de la nourriture, etc. 
+## Structure & Map
 
-Il y aura aussi les temples, permettant d’invoquer les différents Dieux. 
+Le Labyrinthe est situé dans une enclave de montagnes d’une taille de 1200 blocs par 1200 blocs.
+
+Chaque équipe apparaît dans un camp de base. Vous trouverez à proximité 3 mines et une île de Circée afin d’assurer un début de partie équilibré.
+
+COULOIRS MERDE = construire oui, mais pas sortir ! Cochon d’inde en cage, t’as l’idée. Putain de rat de laboratoire !
+
+Dans le labyrinthe seront générées différentes structures aléatoires, comme des mines à ciel ouvert, de nombreux donjons gardés par des monstres, des îles permettant d'avoir de la nourriture, etc.
+
+Toutes les informations lié au structures sont disponible [ici](https://github.com/zelytra/Daedalus/wiki/Structures)
+
+En configuration par défaut, 6 temples parmi 10 seront tirés aléatoirement et générés dans le labyrinthe. C’est à l’intérieur de ces structures que vous trouverez l'hôtel d'invocation du dieu lié à celui-ci. Mais attention ! Ce temple est gardé par un Gardien qui vous donnera du fil à retordre avant d’atteindre l'hôtel.
 
 Enfin, le centre du labyrinthe correspond à la zone du Minotaure dont il ne peut sortir pendant le premier épisode (soit 20 minutes). Il y trouvera de quoi commencer sa survie tranquillement. 
 
-## 2) Mobs
-Leur spawn est activé, et on retrouve aux donjons des mobs customisés. 
+## Mobs
+Les mobs naturels ont la permission d'apparaître dans les couloirs mais pas dans les structures. Cependant, ce n’est pas pour autant que le donjon ne possède pas des mobs qui risquent de compliquer votre progression à l'intérieur.
 
-Quant aux temples, ceux-ci sont gardés par un Gardien (un équivalent de mini-boss) qui lootera le "coeur divin", item nécessaire au craft du totem d'invocation de chaque Dieu.
 
-## 3) PvP et régénération  
-La régénération de la vie est activée, et les Dieux possèdent une barre de vie et demi après invocation (10 cœurs pour tout le monde initialement). Elle est de type 1.8, comme le PvP. 
-Celui-ci est activé dès le début de la partie, le TK (team-kill) étant désactivé ainsi que la canne à pêche.
+## PvP & Régénération  
+Dans la configuration par défaut, la régénération naturelle est activée. Cependant elle a été modifiée afin d’être une version légèrement modifiée de celle de la 1.8 .
+Le PVP est aussi au format 1.8 tout en gardant certaines mécaniques de la 1.16 .
 
-A noter que tous les joueurs sont invulnérables le temps que l'équipe au centre choisisse qui sera le Minotaure (5 minutes max, sinon choix aléatoire parmi l'équipe).
+Celui-ci est activé dès le début de la partie, le TK (team-kill) étant par défaut désactivé.
 
-## 4) Mort
-Lorsqu’un joueur humain meurt, il perd ses attributs (Dieu ou Héros) et est automatiquement mis en spectateur et son aventure se termine dans les cas suivants :
-- s’il est tué par le Minotaure et ses sbires ;
-- s’il est tué par d’autres joueurs ou par un mob après la mort du Minotaure.
+A noter que tous les joueurs sont invulnérables le temps que l'équipe au centre choisisse qui sera le Minotaure.
+
+## Invocation des Dieux
+
+Chaque dieu est lié à un temple et à un totem d’invocation. 
+
+Chaque totem possède un craft qui lui est propre [wiki](https://github.com/zelytra/Daedalus/wiki/Craft), nécessitant toutefois ces deux ressources uniques :
+Le fragment divin : trouvable dans les mines à ciel ouvert
+Le coeur divin : récupérable sur le cadavre d’un gardien
+
+Une fois en possession du totem, il vous suffira de l’utiliser sur l'autel d’invocation.
+
+Concernant le Minotaure, son équipe reçoit directement le totem pour l’invoquer en début de partie. S’il n’est pas choisi au bout de 5 minutes, il sera sélectionné aléatoirement.
+
+Vous trouverez la liste détaillée des différents dieux et du Minotaure disponible [ici](https://github.com/zelytra/Daedalus/wiki/Gods)
+
+
+
+
+## Mort
+### Définitive
+Dans le cas où vous mourrez des mains d’un membre de l’équipe du Minotaure ou bien le cas où le Minotaure est mort, une mort définitive et sans retour vous sera réservée. Un passage en mode spectateur avec une suppression totale de votre inventaire et des avantages que vous disposez pendant la partie.
+
+### Non-Définitive
+Autrement, si le Minotaure est toujours en vie, le joueur sera téléporté à son camp de base sans son inventaire mais gardant les effets passif de son dieu.
 
 Il pourra cependant être ressuscité par l’équipe d’Hadès et rejoindre celle-ci (s'il y a une équipe d'Hadès en jeu) après sa mort (voir détails dans la section "Dieux").
 
-Dans les autres cas, le joueur réapparaît à son camp de base.
+### Minotaure
+Concernant l’équipe du Minotaure, seule la mort définitive leur est réservée.
 
-Concernant l’équipe du Minotaure, les joueurs n’ont qu'une seule vie (pas le droit de respawn).
-
-Note : si un Dieu meurt et respawn, il garde l'item lui donnant son actif s'il en a un (exemple : l'éclair de Zeus). Si il meurt définitivement, l'item donnant l'actif disparaît. 
-
-## 5) Assaut
-A partir de l’épisode 6, les joueurs devront se rendre dans la zone du minotaure.
-
-# Dieux et Minotaure
-* [Gods list](https://github.com/zelytra/Daedalus/wiki/Gods)
+NB : si un Dieu meurt et réapparaît , il garde l'item lui donnant son actif s'il en a un (exemple : l'éclair de Zeus). S' il meurt définitivement, l'item donnant l'actif disparaît. 
 
 # Malédictions
-A partir de l’épisode 3, le Minotaure peut choisir de maudire une équipe d’humains. Il possède 4 malédictions et ne peut pas maudire une équipe deux fois. Lors d’une malédiction apparaît le message suivant : “Le Minotaure a maudit l’équipe [COULEUR] pour cet épisode”. 
-Ces malédictions sont :
-* Malédiction de Chronos : Slowness I ;
+A partir de l’épisode 3, le Minotaure peut choisir de maudire une équipe d’humains. Il possède 4 [malédictions](https://github.com/zelytra/Daedalus/wiki/Curse) et ne peut pas maudire deux fois de suite la même équipe.
 
-* Malédiction d’Héphaïstos : les fusions sont bloquées et les enchantements coûtent trois fois plus cher ;
 
-* Malédiction de Méduse : tous les joueurs de l’équipe deviennent une gorgone. Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 10 secondes) ;
 
-* Malédiction de Tantale : les joueurs de l’équipe ne peuvent plus manger pendant l’épisode (sauf une fois à la moitié de l’épisode). CHEH !
-
-# Endroits spécifiques
-
-* Les mines à ciel ouvert : générées aléatoirement dans le labyrinthe, elles permettront aux joueurs de récolter des minerais afin de se stuffer pendant la partie. Elles donneront 1 à 2 items divins selon votre chance (15% de chance d'en drop deux).
-
-* Les Temples : propres à chaque Dieu, ils permettent d’invoquer ces derniers. Ils possèdent aussi des coffres avec divers items (armes, livres, nourriture, armures...). Le build y est désactivé. Quand un joueur entre dans un temple, il reçoit un message pour le prévenir : "Bienvenue dans le temple de [Dieu]".
-
-Via une boussole custom, les joueurs pourront trouver les temples grâce à l’orientation et la distance indiquées. 
-
-* Les Enfers : seule l’équipe d’Hadès peut y aller, pour réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
-
-* Le Jardin des Hespérides : il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien !
-
-* Île de Circé : Circé est une magicienne puissante qui a le pouvoir de métamorphoser les hommes en animaux, en témoignera Ulysse. Dans son île (présente en réalité en cinq exemplaires), les joueurs trouveront de quoi se nourrir.
-
-* Donjons : lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, armures, potions, livres, bouffe…).
-
-* Oracle : lorsqu’une équipe d’humains s’y rend, elle peut faire apparaître les coordonnées du Dieu d’une autre équipe ou du Minotaure toutes les minutes via un item. Pour cela, il faudra... A DETAILLER
-
-* Forge des cyclopes : A DETAILLER
-
-* Antre de Circée : A DETAILLER
-
-# Easter eggs
+# Succès
 * Achievement OEdipe : tuer quelqu’un dans un combat avec un effet Blindness. 
 * Achievement Yousk2 : apparaît quand quelqu’un crafte une potion.
 
-# Conditions de victoire
-## 1) Humains 
-Une équipe gagne quand elle est la dernière à survivre.
-## 2) Minotaure
-Le Minotaure et ses minions vainquent une fois tous les humains morts. Ils pourront se délecter de leurs restes avec avidité.
-# Aide aux crafts
 
-Via la commande /wiki, les joueurs pourront voir quels sont les crafts pour invoquer chaque Dieu, leurs bonus, les règles des événements aléatoires et autres.
 
-Les potions ne sont pas craftables par les joueurs.
