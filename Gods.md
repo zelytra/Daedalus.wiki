@@ -1,4 +1,4 @@
-#Bonus des Dieux et du Minotaure
+#Bonus des Dieux et du Minotaure  
 Chaque Dieu et le Minotaure possède un bonus individuel détaillé dans le tableau ci-dessous en plus du bonus collectif passif (sauf si même bonus du Dieu mais qui est plus fort, ex : Hermès). 
 Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 
