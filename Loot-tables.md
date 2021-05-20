@@ -2,10 +2,10 @@
 |Item|Luck[%]|
 |-------|-------
 |cooked_porkchop x5|5%|
-|cooked_fish x3|5%|
+|cooked_cod x3|5%|
 |cooked_salmon x3|5%|
 |cooked_beef x5|5%|
-|cooked_chiken x5|5%|
+|cooked_chicken x5|5%|
 |cooked_mutton x5|5%|
 |cooked_rabbit x3|5%|
 |oak_planks x4|5%|
@@ -22,11 +22,11 @@
 |iron_nugget x7|2%|
 |coal x10|2%|
 |book|2%|
-|pumpkin_seed|2%|
-|melon_seed|2%|
+|pumpkin_seeds|2%|
+|melon_seeds|2%|
 |cocoa_beans|2%|
 |iron_ingot x5|1,5%|
-|golden_nugget x7|1%|
+|gold_nugget x7|1%|
 |bucket|1%|
 |egg x2|1%|
 |bow|1%|
@@ -34,7 +34,7 @@
 |shield|1%|
 |iron_pickaxe|0,7%|
 |iron_axe|0,7%|
-|golden_ingot x8|0,5%|
+|gold_ingot x8|0,5%|
 |iron_sword|0,5%|
 |experience_bottle|0,5%|
 |chainmail_helmet|0,3%|
@@ -57,7 +57,7 @@
 |cooked_porkchop x5|5%|
 |cooked_beef x5|5%|
 |redstone x10|4,5%|
-|golden_ingot x8|4%|
+|gold_ingot x8|4%|
 |lapis_lazuli x10|4%|
 |string x3|4%|
 |leather x3|4%|
