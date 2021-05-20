@@ -93,48 +93,43 @@
 |cooked_beef x3|5%|
 |cooked_porkchop x3|5%|
 |stick x2|5%|
-|arrow (x10)|4%|
-|golden_apple|4%|
+|arrow (x10)|5%|
+|golden_apple|5%|
+|experience_bottle (x5)|4%|
+|experience_bottle (x20)|3%|
 |spectral_arrow (x5)|3%|
 |shield|3%|
-|experience_bottle (x5)|3%|
-|tipped_arrow [Slowness I 11s]|3%|
-|tipped_arrow [Weakness I 11s]|3%|
+|enchanted_book[Protection I]|3%|
+|enchanted_book[Projectile Protection I]|3%|
+|enchanted_book[Sharpness I]|3%|
+|diamond_sword|3%|
+|potion [Instant Health I]|3%|
 |book x2|2%|
 |bow|2%|
-|golden_sword|2%|
-|potion [Instant Health I] x3|2%|
 |enchanted_book[Power I]|2%|
-|tipped_arrow[Slowness I 30s]|2%|
-|tipped_arrow[Instant Damage I]|2%|
-|tipped_arrow[Poison I 5s]|2%|
-|tipped_arrow[Slowness I 30s]|2%|
 |enchanted_book[Unbreaking I]|2%|
-|iron_sword|2%|
 |enchanted_book[Knockback I]|2%|
-|experience_bottle (x20)|2%|
 |enchanted_book[Multishot]|2%|
-|enchanted_book[Piercing I]|2%|
-|enchanted_book[Quick Charge I]|2%|
-|enchanted_book[Protection I]|2%|
-|enchanted_book[Projectile Protection I]|2%|
-|enchanted_book[Sharpness I]|2%|
+|enchanted_book[Piercing II]|2%|
+|enchanted_book[Quick Charge II]|2%|
+|enchanted_book[Protection II]|2%|
+|enchanted_book[Projectile Protection II]|2%|
+|enchanted_book[Sharpness II]|2%|
+|splash_potion [Instant Health I]|2%|
+|diamond|1,5%|
 |crossbow|1%|
-|diamond|1%|
-|tipped_arrow[Instant Damage II]|1%|
-|iron_helmet|1%|
-|iron_chestplate|1%|
-|iron_leggings|1%|
-|iron_boots|1%|
-|enchanted_book[Piercing II]|1%|
-|enchanted_book[Quick Charge II]|1%|
-|enchanted_book[Protection II]|1%|
-|enchanted_book[Projectile Protection II]|1%|
-|enchanted_book[Sharpness II]|1%|
-|splash_potion x5 [Instant Health I]|0,9%|
+|diamond_helmet|1%|
+|diamond_chestplate|1%|
+|diamond_leggings|1%|
+|diamond_boots|1%|
+|enchanted_book[Piercing III]|1%|
+|enchanted_book[Quick Charge III]|1%|
+|enchanted_book[Protection III]|1%|
+|enchanted_book[Projectile Protection III]|1%|
+|enchanted_book[Sharpness III]|1%|
 |enchanted_book[Punch I]|0,5%|
-|tipped_arrow[Poison I 11s]|0,5%|
-|enchanted_book[Flame]|0,1%|
+|enchanted_book[Flame]|0,5%|
+|enchanted_book[Infinity]|0,5%|
 
 # Temples
 |Item|Luck[%]|
