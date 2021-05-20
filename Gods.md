@@ -8,7 +8,7 @@ Au niveau du temple, le Gardien (mobs custom énervé) droppera un cœur divin �
 
 Concernant le Minotaure, son équipe reçoit directement l’item pour l’invoquer en début de partie. Ils ont 5 minutes pour choisir quel joueur sera Minotaure, après ce délai le plugin choisira aléatoirement.
 
-## 2) Bonus des Dieux et du Minotaure
+##Bonus des Dieux et du Minotaure
 Chaque Dieu et le Minotaure possède un bonus individuel détaillé dans le tableau ci-dessous en plus du bonus collectif passif (sauf si même bonus du Dieu mais qui est plus fort, ex : Hermès). 
 Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 
