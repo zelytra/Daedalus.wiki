@@ -1,11 +1,11 @@
 # Player's spawn
 |Item|Luck[%]|
 |-------|-------
-|cooked_porkchop x3|5%|
+|cooked_porkchop x2|5%|
 |cooked_cod x1|5%|
 |cooked_salmon x2|5%|
-|cooked_beef x4|5%|
-|cooked_chicken x3|5%|
+|cooked_beef x3|5%|
+|cooked_chicken x1|5%|
 |cooked_mutton x2|5%|
 |cooked_rabbit x1|5%|
 |oak_planks x4|5%|
@@ -54,8 +54,8 @@
 |iron_ingot x5|7%|
 |oak_planks x4|5%|
 |stick x2|5%|
-|cooked_porkchop x3|5%|
-|cooked_beef x4|5%|
+|cooked_porkchop x2|5%|
+|cooked_beef x3|5%|
 |redstone x10|4,5%|
 |gold_ingot x8|4%|
 |lapis_lazuli x10|4%|
@@ -89,9 +89,9 @@
 |Item|Luck[%]|
 |-------|-------
 |oak_planks x4|5%|
-|cooked_porkchop x4|5%|
+|cooked_porkchop x2|5%|
 |cooked_beef x3|5%|
-|cooked_porkchop x3|5%|
+|cooked_porkchop x1|5%|
 |stick x2|5%|
 |arrow (x10)|5%|
 |golden_apple|5%|
