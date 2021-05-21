@@ -13,7 +13,6 @@ Vous chercherez, avant tout affrontement avec le Minotaure et son équipe, à vo
 * [Règles [French]](https://github.com/zelytra/Daedalus/wiki/Règles-%5BFrench%5D)
 * [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BEnglish%5D)
 ## Gameplay
-* [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
 * [Structures](https://github.com/zelytra/Daedalus/wiki/Structures)
 * [Gods](https://github.com/zelytra/Daedalus/wiki/Gods)
 * [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
@@ -23,6 +22,7 @@ Vous chercherez, avant tout affrontement avec le Minotaure et son équipe, à vo
 ## Technical
 * [Commands](https://github.com/zelytra/Daedalus/wiki/Commands)
 * [Maze generation](https://github.com/zelytra/Daedalus/wiki/Maze-generation)
+* [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
 
 
 
