@@ -12,6 +12,8 @@ Via une boussole custom, les joueurs pourront trouver les temples grâce à l’
 ## Les Enfers
 Seule l’équipe d’Hadès peut y aller, pour réanimer un joueur mort, peu importe son équipe. Ce joueur rejoint ainsi l’équipe d’Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Son entrée se trouve sous le temple de cette équipe.
 
+Note : il ne s'agit pas de la dimension du Nether.
+
 ## Le Jardin des Hespérides
 Il permet d’obtenir des pommes d’or grâce à ses arbres magiques. Gare à Ladon, son gardien !
 
