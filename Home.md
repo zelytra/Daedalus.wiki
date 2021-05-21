@@ -18,7 +18,7 @@ Vous chercherez, avant tout affrontement avec le Minotaure et son équipe, à vo
 * [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
 * [Malédictions](https://github.com/zelytra/Daedalus/wiki/Curse)
 * [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
-* [Loot-tables](https://github.com/zelytra/Daedalus/wiki/Loot-tables)
+* [Loot tables](https://github.com/zelytra/Daedalus/wiki/Loot-tables)
 ## Technique
 * [Commandes](https://github.com/zelytra/Daedalus/wiki/Commands)
 * [Génération du labyrinthe](https://github.com/zelytra/Daedalus/wiki/Maze-generation)
