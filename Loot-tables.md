@@ -61,29 +61,29 @@
 |lapis_lazuli x10|4%|
 |string x3|4%|
 |leather x3|4%|
+|arrow x10|4%|
 |emerald|3,5%|
 |flint x3|3%|
 |feather x3|3%|
-|arrow x10|3%|
-|iron_pickaxe|3%|
-|iron_axe|3%|
 |glass_bottle x5|3%|
 |paper x2|3%|
 |shield|3%|
+|iron_pickaxe|2%|
+|iron_axe|2%|
 |bow|2%|
 |enchanted_book[Efficiency I]|2%|
 |enchanted_book[Unbreaking I]|2%|
 |book|2%|
 |diamond|1,5%|
 |iron_sword|1,5%|
+|golden_apple|1%|
 |crossbow|1%|
 |enchanted_book[Efficiency II]|1%|
 |enchanted_book[Unbreaking II]|1%|
 |enchanted_book[Sharpness I]|1%|
 |enchanted_book[Power I]|1%|
 |enchanted_book[Protection I]|1%|
-|anvil|0,9%|
-|golden_apple|0,1%|
+|anvil|1%|
 
 # Dungeons
 |Item|Luck[%]|
