@@ -34,7 +34,7 @@ Chaque équipe apparaît dans un camp de base. Vous trouverez à proximité 3 mi
 
 COULOIRS MERDE = construire oui, mais pas sortir ! Cochon d’inde en cage, t’as l’idée. Putain de rat de laboratoire !
 
-Dans le labyrinthe seront générées différentes structures aléatoires, comme des mines à ciel ouvert, de nombreux donjons gardés par des monstres, des îles permettant d'avoir de la nourriture, etc...
+Dans le labyrinthe seront générées différentes structures aléatoires, comme des mines à ciel ouvert, de nombreux donjons gardés par des monstres, des îles permettant d'avoir de la nourriture, etc.
 
 Toutes les informations liées aux structures sont disponibles [ici](https://github.com/zelytra/Daedalus/wiki/Structures).
 
