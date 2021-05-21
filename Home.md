@@ -9,7 +9,7 @@ TO DO : Explain project
 * [Structures](https://github.com/zelytra/Daedalus/wiki/Structures)
 * [Gods](https://github.com/zelytra/Daedalus/wiki/Gods)
 * [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
-* [Curs](https://github.com/zelytra/Daedalus/wiki/Curs)
+* [Curse](https://github.com/zelytra/Daedalus/wiki/Curse)
 * [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
 * [Loottable](https://github.com/zelytra/Daedalus/wiki/Loottable)
 
