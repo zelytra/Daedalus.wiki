@@ -1,4 +1,4 @@
-# Malédictions
+
 Durée de 20 minutes (1 épisode) et appliqué par le minotaure. Il possède le choix de l'équipe et de la malédiction à appliquer mais ne peut maudire deux fois la même équipe.
 
 ## Malédiction de Méduse
