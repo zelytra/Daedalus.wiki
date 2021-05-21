@@ -3,7 +3,7 @@ TO DO : Explain project
 # Summary
 
 * [Règles [French]](https://github.com/zelytra/Daedalus/wiki/Règles-%5BFrench%5D)
-* [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BFrench%5D)
+* [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BEnglish%5D)
 
 * [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
 * [Structure](https://github.com/zelytra/Daedalus/wiki/Structure)
