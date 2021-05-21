@@ -11,7 +11,7 @@ TO DO : Explain project
 * [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
 * [Curse](https://github.com/zelytra/Daedalus/wiki/Curse)
 * [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
-* [Loottable](https://github.com/zelytra/Daedalus/wiki/Loottable)
+* [Loottable](https://github.com/zelytra/Daedalus/wiki/Loot-tables)
 
 * [Commands](https://github.com/zelytra/Daedalus/wiki/Commands)
 * [Maze generation](https://github.com/zelytra/Daedalus/wiki/Maze-generation)
