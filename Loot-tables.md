@@ -16,7 +16,7 @@
 |paper x2|3%|
 |feather x3|3%|
 |flint x3|3%|
-|arrow x10|3%|
+|arrow x5|3%|
 |glass_bottle x5|3%|
 |apple x2|2,9%|
 |iron_nugget x7|2%|
@@ -50,40 +50,40 @@
 # Mines
 |Item|Luck[%]|
 |-------|-------
-|coal x10|7%|
-|iron_ingot x5|7%|
-|oak_planks x4|5%|
-|stick x2|5%|
+|oak_planks x4|9%|
+|stick x2|9%|
+|coal x5|7%|
+|iron_ingot x2|6%|
 |cooked_porkchop x2|5%|
 |cooked_beef x3|5%|
 |redstone x10|4,5%|
-|gold_ingot x8|4%|
-|lapis_lazuli x10|4%|
+|gold_ingot x2|4%|
+|lapis_lazuli x3|4%|
 |string x3|4%|
 |leather x3|4%|
-|arrow x10|4%|
-|emerald|3,5%|
+|arrow x5|4%|
 |flint x3|3%|
 |feather x3|3%|
-|glass_bottle x5|3%|
+|glass_bottle x3|3%|
 |paper x2|3%|
 |shield|3%|
+|emerald|2,5%|
 |iron_pickaxe|2%|
 |iron_axe|2%|
 |bow|2%|
-|enchanted_book[Efficiency I]|2%|
-|enchanted_book[Unbreaking I]|2%|
 |book|2%|
-|diamond|1,5%|
-|iron_sword|1,5%|
+|enchanted_book[Efficiency I]|1%|
+|enchanted_book[Unbreaking I]|1%|
+|diamond|1%|
+|iron_sword|1%|
 |golden_apple|1%|
 |crossbow|1%|
-|enchanted_book[Efficiency II]|1%|
-|enchanted_book[Unbreaking II]|1%|
-|enchanted_book[Sharpness I]|1%|
-|enchanted_book[Power I]|1%|
-|enchanted_book[Protection I]|1%|
-|anvil|1%|
+|enchanted_book[Efficiency II]|0,5%|
+|enchanted_book[Unbreaking II]|0,5%|
+|enchanted_book[Sharpness I]|0,5%|
+|enchanted_book[Power I]|0,5%|
+|enchanted_book[Protection I]|0,5%|
+|anvil|0,5%|
 
 # Dungeons
 |Item|Luck[%]|
@@ -93,11 +93,11 @@
 |cooked_beef x3|5%|
 |cooked_porkchop x1|5%|
 |stick x2|5%|
-|arrow (x10)|5%|
+|arrow x5|5%|
 |golden_apple|5%|
-|experience_bottle (x5)|4%|
-|experience_bottle (x20)|3%|
-|spectral_arrow (x5)|3%|
+|experience_bottle x5|4%|
+|experience_bottle x20|3%|
+|spectral_arrow x5|3%|
 |shield|3%|
 |enchanted_book[Protection I]|3%|
 |enchanted_book[Projectile Protection I]|3%|
