@@ -57,7 +57,7 @@ Celui-ci est activé dès le début de la partie, le TK (team-kill) étant par d
 
 Chaque dieu est lié à un temple et à un totem d’invocation. 
 
-Chaque totem possède un craft qui lui est propre [wiki](https://github.com/zelytra/Daedalus/wiki/Craft), nécessitant toutefois ces deux ressources uniques :
+Chaque totem possède un craft qui lui est propre ([wiki])(https://github.com/zelytra/Daedalus/wiki/Craft), nécessitant toutefois ces deux ressources uniques :
 Le fragment divin : trouvable dans les mines à ciel ouvert
 Le coeur divin : récupérable sur le cadavre d’un Gardien
 
