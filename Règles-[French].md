@@ -10,7 +10,7 @@ Vous chercherez, avant tout affrontement avec le Minotaure et son équipe, à vo
 
 ## Équipes
 
-Le jeu compte 5 équipes toutes composées de 5 à 10 joueurs.
+Le jeu compte 5 équipes toutes composées de 3 joueurs au minimum.
 
 Les 4 équipes humaines ont la possibilité d'invoquer un dieu grec chacune.
 Le joueur invoquant le dieu se voit attribuer ses pouvoirs, et confère à ses alliés des bonus collectifs.
