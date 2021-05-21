@@ -4,7 +4,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 
 |Dieu| Actif| Passif
 |------|-----|-----|
-|Zeus|<ul><li>Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs|<ul><li>Aucun dégât de chute</li><li> 3 coeurs de vie en plus</li>
+|Zeus|<ul><li>Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs|<ul><li>Aucun dégât de chute</li><li> 2 coeurs de vie en plus</li>
 |Poséidon|<ul><li>Bottes en netherite Depth Strider III Protection III Unbreakable</li><li>Regeneration II dans l’eau</li><li>Trident Loyalty III Impaling III Unbreakable</li></ul>|<ul><li>Respiration infinie sous l’eau</li><li>Bottes en diamant Depth Strider II Protection II</li><li>1 coeur en plus</li><li>Trident Loyalty III</li></ul>
 |Hadès|<ul><li>Invocation de 2 wither squelettes toutes les 2 minutes</li><li>5 s de Strength II après un kill</li><li>Résurrection d’un joueur* </li></ul>|<ul><li>Fire Resistance</li><li>1 coeur en plus</li></ul>
 |Arès|<ul><li>Strength I</li><li>Plastron en netherite Thorns III Unbreaking III Unbreakable</li></ul>|<ul><li>10 secondes de Strength I et Speed I après chaque kill</li></ul>
