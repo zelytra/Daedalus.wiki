@@ -6,7 +6,7 @@ TO DO : Explain project
 * [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BEnglish%5D)
 
 * [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
-* [Structure](https://github.com/zelytra/Daedalus/wiki/Structure)
+* [Structures](https://github.com/zelytra/Daedalus/wiki/Structures)
 * [Gods](https://github.com/zelytra/Daedalus/wiki/Gods)
 * [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
 * [Curs](https://github.com/zelytra/Daedalus/wiki/Curs)
