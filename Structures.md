@@ -1,4 +1,4 @@
-# Les mines à ciel ouvert
+## Les mines à ciel ouvert
 
 Générées aléatoirement dans le labyrinthe, elles permettront aux joueurs de récolter des minerais afin de se stuffer pendant la partie. Elles donneront 1 à 2 items divins selon votre chance (15% de chance d'en drop deux).
 
