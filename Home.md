@@ -2,11 +2,14 @@
 TO DO : Explain project
 # Summary
 
-* [Rules [French]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BFrench%5D)
+* [Règles [French]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BFrench%5D)
 * [Rules[English]](https://github.com/zelytra/Daedalus/wiki/Rules-%5BFrench%5D)
 
 * [Configuration](https://github.com/zelytra/Daedalus/wiki/Configuration)
+* [Structure](https://github.com/zelytra/Daedalus/wiki/Structure)
 * [Gods](https://github.com/zelytra/Daedalus/wiki/Gods)
+* [Craft](https://github.com/zelytra/Daedalus/wiki/Craft)
+* [Curs](https://github.com/zelytra/Daedalus/wiki/Curs)
 * [Custom Items Blocks](https://github.com/zelytra/Daedalus/wiki/Custom-Items-Blocks)
 * [Loottable](https://github.com/zelytra/Daedalus/wiki/Loottable)
 
