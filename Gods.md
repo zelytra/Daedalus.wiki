@@ -15,7 +15,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 |Athéna|<ul><li>Lance Sharpness IV Impaling III Loyalty III Unbreakable</li><li>Bouclier Unbreakable</li></ul>|<ul><li>Tuer un mob (15% Tiers I, 5% Tiers II, 1% Tiers III) ou un joueur (60% Tiers I, 25% Tiers II, 15% Tiers III) permet d’obtenir un livre d’enchantement aléatoire avec une certaine probabilité***</li></ul>
 |Dionysos|<ul><li>Inflige Nausea I aux ennemis alentours (r= 10 blocs) pendant 15 secondes, activable toutes les 2 minutes</li></ul>|<ul><li>Boire des fioles d’eau permet d’obtenir un effet de potion aléatoire positif ** (80% de chance, et 25% de chances d’avoir en plus Nausea I pendant 5 secondes)</li></ul>
 ||||
-|Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance II</li><li>Une barre de vie supplémentaire</li><li>Peut charger l’ennemi</li></ul>|<ul><li>Resistance I</li><li>5 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
+|Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance II</li><li>Une barre de vie supplémentaire</li><li>Peut charger l’ennemi et inflige 2 cœurs constant + propulse dans les airs les joueurs sur son chemin</li></ul>|<ul><li>Resistance I</li><li>5 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
 
 * : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ensuite, l’équipe devra aller chercher le joueur aux Enfers et le ramener dans le labyrinthe (la présence d’Hadès est nécessaire). Au bout de 20 minutes d'attente, le joueur attendant sa résurrection peut décider de quitter la partie. 
 
