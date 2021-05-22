@@ -2,7 +2,7 @@
 Chaque Dieu et le Minotaure possède un bonus individuel détaillé dans le tableau ci-dessous en plus du bonus collectif passif (sauf si même bonus du Dieu mais qui est plus fort, ex : Hermès). 
 Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 
-|Dieu| Actif| Passif
+|Dieu invoqué| Bonus du Dieu| Bonus de l'équipe
 |------|-----|-----|
 |Zeus|<ul><li>Éclair qui inflige 2 coeurs aux ennemis (activable toutes les 30 secondes) dans un rayon de 5 blocs|<ul><li>Aucun dégât de chute</li><li> 2 coeurs de vie en plus</li>
 |Poséidon|<ul><li>Bottes en netherite Depth Strider III Protection III Unbreakable</li><li>Regeneration II dans l’eau</li><li>Trident Loyalty III Impaling III Unbreakable</li></ul>|<ul><li>Respiration infinie sous l’eau</li><li>Bottes en diamant Depth Strider II Protection II</li><li>1 coeur en plus</li><li>Trident Loyalty III Unbreakable</li></ul>
