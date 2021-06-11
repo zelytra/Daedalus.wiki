@@ -29,7 +29,7 @@ Dans le labyrinthe seront aléatoirement générées différentes structures, co
 
 Toutes les informations liées aux structures sont disponibles [ici](https://github.com/zelytra/Daedalus/wiki/Structures).
 
-En configuration par défaut, 6 temples parmi les 10 seront tirés aléatoirement et générés dans le labyrinthe. C’est à l’intérieur de ces structures que vous trouverez l'autel d'invocation du dieu lié à celui-ci. Mais attention ! Ce temple est gardé par un Gardien qui vous donnera du fil à retordre avant d’atteindre l'autel.
+10 temples seront générés dans le labyrinthe. C’est à l’intérieur de ces structures que vous trouverez l'autel d'invocation du dieu lié à celui-ci. Mais attention ! Ce temple est gardé par un Gardien qui vous donnera du fil à retordre avant d’atteindre l'autel.
 
 Enfin, le centre du labyrinthe correspond à la zone du Minotaure dont il ne peut sortir durant le premier épisode (soit 20 minutes). Il y trouvera de quoi commencer sa survie tranquillement. 
 
