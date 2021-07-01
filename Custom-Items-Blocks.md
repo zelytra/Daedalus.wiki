@@ -25,6 +25,7 @@ _*CMD : Custom Model Data_
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Medusa's Head|21|Lors de la malédiction de Méduse, tous les joueurs de l’équipe deviennent une gorgone (casque remplacé par la tête custom). Toute personne la regardant sera transformée en pierre pendant 15 secondes (figé, cooldown de 20 secondes) et 5 secondes pour les joueurs d’une autre équipe (dégâts divisés par deux et cooldown de 60 secondes)| minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Hermes's Caduceus|22|Randomise l'inventaire de ses ennemies (3min de cooldown) | minecraft:phantom_membrane
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Compass|23|Pointe vers les différents temples et indique la distance par rapport à ceux-ci. Si un Dieu est invoqué, elle pointe désormais vers le Dieu et non plus son temple. Ne pointe pas le Minotaure.| minecraft:compass
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)|Verre de Dionysos|24|A rediger| minecraft:phantom_membrane
 
 # Blocks
 |Image|Name| Specifications| Vanilla Item  
