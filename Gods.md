@@ -17,7 +17,7 @@ Tous ces bonus sont présents une fois le Dieu ou le Minotaure invoqué.
 ||||
 |Minotaure|<ul><li>Tête de minotaure Protection IV et donnant Resistance I</li><li>Une demi-barre de vie supplémentaire</li><li>Peut charger l’ennemi toutes les 30 s et infliger 2 cœurs de dégâts constant + propulser dans les airs les joueurs sur son chemin</li></ul>|<ul><li>2 coeurs supplémentaires</li><li>Flair : grogne quand un Héros est à moins de 50 blocs (PAS LES DIEUX)</li></ul>
 
- * : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ce joueur est ainsi téléporté sur Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Au bout de 20 minutes d'attente, le joueur attendant sa résurrection peut décider de quitter la partie. 
+* : lorsqu’un joueur meurt, Hadès choisira si oui ou non son équipe choisit de le ressusciter (2 minutes de délai). Ce joueur est ainsi téléporté sur Hadès, et perd tous ses pouvoirs précédents (s’il était Dieu, Minotaure, ou Héros) au profit des pouvoirs de l’équipe d’Hadès. Au bout de 20 minutes d'attente, le joueur attendant sa résurrection peut décider de quitter la partie. 
 
 ** : listes des différents effets et de leurs probabilités respectives :
 |Tiers I [80%]|Tiers II [20%]
