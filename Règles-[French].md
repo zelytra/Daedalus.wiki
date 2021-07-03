@@ -72,6 +72,7 @@ Vous trouverez la liste détaillée des différents dieux et du Minotaure dispon
 ### Définitive
 Tout joueur tué par un membre de l’équipe du Minotaure meurt définitivement.
 Dans le cas où le Minotaure est mort, TOUTE mort du joueur est définitive.
+Si un joueur meurt et que le shrink a atteint son spawn, sa mort est définitive.
 
 Il pourra cependant être ressuscité par l’équipe d’Hadès et rejoindre celle-ci (s'il y a une équipe d'Hadès en jeu) après sa mort (voir détails [ici](https://github.com/zelytra/Daedalus/wiki/Gods)).
 ### Non-Définitive
