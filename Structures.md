@@ -34,6 +34,6 @@ _Pour potions_
 A DETAILLER
 _Pour arbalètes, elytras 1 de durabilité, tipped arrow, spectral arrow et autres "gadgets" du genre_
 
-## Mine d'Héphaïstos
+## Bibliothèque d'Athéna
 A DETAILLER
-_Structure avec netherite ?_
+_Structure avec table d'enchant level 30 ?_
