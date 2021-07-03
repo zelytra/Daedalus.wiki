@@ -20,9 +20,20 @@ Lieux avec des monstres dangereux, ils permettent d’obtenir du stuff (armes, a
 
 ## Oracle 
 A DETAILLER
+_Structure présente trois fois pour le Minotaure, s'il récupère 3 items uniques (lui seul peut les obtenir) et fait un craft avec ces derniers il obtient un bonus comme avoir les 5 cœurs en plus par joueur ?_
 
 ## Forge des cyclopes
 A DETAILLER
+_Pour des livres d'enchants_
 
 ## Antre de Circée
 A DETAILLER
+_Pour potions_
+
+## Laboratoire de Dédale
+A DETAILLER
+_Pour arbalètes, elytras 1 de durabilité, tipped arrow, spectral arrow et autres "gadgets" du genre_
+
+## Mine d'Héphaïstos
+A DETAILLER
+_Structure avec netherite ?_
