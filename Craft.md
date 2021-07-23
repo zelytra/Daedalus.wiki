@@ -18,7 +18,7 @@
 |------|------|-----|-----|----|  
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/heart_of_the_sea.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/heart_of_the_sea.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_block.png)x3|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_block.png)x3||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_block.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_block.png)||
 
 ||||||
 |------|------|-----|-----|----|  
@@ -29,16 +29,16 @@
 ## Hadès
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/bone.png)x12|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/bone.png)x12||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/bone.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/bone.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian.png)x2||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/netherite_scrap.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian.png)||
 
 ## Arès
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/iron_helmet.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/iron_leggings.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_sword.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_chestplate.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/diamond_chestplate.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/diamond_boots.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_axe.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_boots.png)||
 
 ## Aphrodite
 ||||||
