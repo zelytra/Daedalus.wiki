@@ -98,5 +98,5 @@
 ||||||
 |------|------|-----|-----|----|  
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/gold_ingot.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/compass.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_tracker.png)
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/compass.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_tracker.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/gold_ingot.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)||
