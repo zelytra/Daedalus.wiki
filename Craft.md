@@ -77,20 +77,26 @@
 ## Athéna
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/diamond_helmet.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/enchanting_table_side.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/diamond_helmet.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/enchanting_table_side.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/shield.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/book.png)||
 
 ## Dionysos
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/glass_bottle.png)x32|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/glass_bottle.png)x32||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/sweet_berries.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/sweet_berries.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x5|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x5||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/chorus_flower.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/chorus_flower.png)||
 
-## Divine Compass
 ||||||
 |------|------|-----|-----|----|  
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/obsidian.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2||
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/iron_block.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_tracker.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/flint.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone.png)x4|![item](https://github.com/zelytra/Daedalus/blob/master/img/flint.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_lazuli.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone_block.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_lazuli.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone_block.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/diamond.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone_block.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/chorus_flower.png)
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_lazuli.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/redstone_block.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/lapis_lazuli.png)||
+
+## Divine Tracker
+||||||
+|------|------|-----|-----|----|  
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/gold_ingot.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/compass.png)x2|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)x2|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_tracker.png)
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/gold_ingot.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/emerald.png)||
