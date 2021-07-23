@@ -66,7 +66,7 @@
 |------|------|-----|-----|----|  
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/nether_star.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/nether_star.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/bow.png)x16|![item](https://github.com/zelytra/Daedalus/blob/master/img/arrow.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/crossbow_standby.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/bow.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/arrow.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/crossbow_standby.png)||
 
 ||||||
 |------|------|-----|-----|----|  
