@@ -52,7 +52,7 @@
 |------|------|-----|-----|----|  
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_hoe.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/golden_hoe.png)||
 |![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_heart.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/divine_fragment.png)|**➔**|![item](https://github.com/zelytra/Daedalus/blob/master/img/test.png)
-|![item](https://github.com/zelytra/Daedalus/blob/master/img/hay_block.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/cake.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/hay_block.png)||
+|![item](https://github.com/zelytra/Daedalus/blob/master/img/hay_block_side.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/cake.png)|![item](https://github.com/zelytra/Daedalus/blob/master/img/hay_block_side.png)||
 
 ## Hermès
 ||||||
