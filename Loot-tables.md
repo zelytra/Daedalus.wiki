@@ -135,3 +135,10 @@
 # Temples
 |Item|Luck[%]|
 |-------|-------
+|oak_planks x48|30%|
+|cooked_beef x10|20%|
+|arrow x10|20%|
+|diamond|10%|
+|spectral_arrow x10|10%|
+|experience_bottle x20|5%|
+|golden_apple x2|5%|
