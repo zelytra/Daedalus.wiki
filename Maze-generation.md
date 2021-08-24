@@ -1,1 +1,0 @@
-TO DO : explanation of the algorithm
